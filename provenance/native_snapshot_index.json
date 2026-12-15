@@ -1,0 +1,776 @@
+[
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "Snakefile",
+    "collected_file": "02_native_docking/Snakefile",
+    "sha256": "51c628a482e3a37558c6b2c7431933f751368855ef11fc3e9bffcaded6f42651"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "amber/Snakefile",
+    "collected_file": "02_native_docking/amber/Snakefile",
+    "sha256": "b93acc39ed206dcf0d48c4dc1ca4a05dbc1d87466c306ddaf392b6d353be564f"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "amber/config.yaml",
+    "collected_file": "02_native_docking/amber/config.yaml",
+    "sha256": "4d304b188b39f80ccd9a056b5a4310461d6e4b9246e58319831eb05b601d7d3a"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "amber/environment.yaml",
+    "collected_file": "02_native_docking/amber/environment.yaml",
+    "sha256": "9f4596649f33e7627bdd7c92b61dd4877aec4be8cd117b2a4982dd4cf1a1c67f"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "amber/inline_rescore.smk",
+    "collected_file": "02_native_docking/amber/inline_rescore.smk",
+    "sha256": "4d6b774e4daafd4c7476fcd84fb66fed5b373432f2086e78f099bcb05912d5e6"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/aggregate_results.py",
+    "collected_file": "02_native_docking/scripts/aggregate_results.py",
+    "sha256": "023179ce19b9ae7d5e943336fef9073a7bcb8b6a91bbdcf089351c6a3ab2d61e"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/amber_cascade_o2.py",
+    "collected_file": "02_native_docking/scripts/amber_cascade_o2.py",
+    "sha256": "ed83ebe59c797fda1831744f8892e0f3638d5bc90037b2d0c14916fcd398a5af"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/amber_workflow.py",
+    "collected_file": "02_native_docking/scripts/amber_workflow.py",
+    "sha256": "cdbe6a3fcd8c750e9fc2664abc6ed1fe5eacb5ef352be4493ac48ef44725e6d5"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/analyze_results.py",
+    "collected_file": "02_native_docking/scripts/analyze_results.py",
+    "sha256": "44732a4a444a2e3418b5830684052ba21bb1507f94eed115cb2ec5ac05f80f04"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/build_pocket_manifest.py",
+    "collected_file": "02_native_docking/scripts/build_pocket_manifest.py",
+    "sha256": "0588b9ba2c933b2a5a6428697cdd7b67d3c3029b399ad66d6fb565d7f86ee365"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/dock.py",
+    "collected_file": "02_native_docking/scripts/dock.py",
+    "sha256": "1e2d8d1e4c4807faae4f608299e74c10f538ec0309edb04bfd7575a159f88e60"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/dock_gnina.py",
+    "collected_file": "02_native_docking/scripts/dock_gnina.py",
+    "sha256": "476fd3b9eb089c324fa412ca4405c19f8f8bf6bff9016ed44acddd880d61f620"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/make_histogram.py",
+    "collected_file": "02_native_docking/scripts/make_histogram.py",
+    "sha256": "c418f1f74e690f5eedef6d071f510522732f3d100825906f036429f8f94c3659"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/prepare_gnina_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_gnina_ligand.py",
+    "sha256": "3d57eabc2a14c931e8b37634c3b5e04b527a75d7a9b24972d907ef4e731b35ed"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/prepare_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_ligand.py",
+    "sha256": "c0b43021884f50b08b58b157fb8f631dc0b8168969d05b8a025418307e9fefde"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/prepare_receptor.py",
+    "collected_file": "02_native_docking/scripts/prepare_receptor.py",
+    "sha256": "3f9cee2a506a9f895fbbf2ae1b14435e973225d5e0e8212d02eaefbc4caf8a73"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/prepare_screen_library.py",
+    "collected_file": "02_native_docking/scripts/prepare_screen_library.py",
+    "sha256": "bba7f7b8bb2518cd7a04f085908a8ba23a303da80383b6aa7aa396073489b3a3"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/repair_repe_dimer.py",
+    "collected_file": "02_native_docking/scripts/repair_repe_dimer.py",
+    "sha256": "e4d8a2f09166a0520c13921fed3a7d664b226646b727102b62d6dbe6cce2db3c"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/run_amber_ensemble.py",
+    "collected_file": "02_native_docking/scripts/run_amber_ensemble.py",
+    "sha256": "81c72e33a7091eb2abae7066282321cf7aad9967b7729854e6ac934adc3404d4"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/screen_cascade.py",
+    "collected_file": "02_native_docking/scripts/screen_cascade.py",
+    "sha256": "506bf76cbbfc8f7e8d7261e54003a7f0a19baab7e9a598204707af8b5b1b8b72"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/screen_config.py",
+    "collected_file": "02_native_docking/scripts/screen_config.py",
+    "sha256": "0e855832a0838e9ffa7eebc1175d190780cef30b422a1e68bf7a6bffc909a444"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/screen_o2.py",
+    "collected_file": "02_native_docking/scripts/screen_o2.py",
+    "sha256": "b1658705c126669e1fc989c49ad258127f5df511e7b4bc1b6936992d0fa8935a"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/screen_o2.sbatch",
+    "collected_file": "02_native_docking/scripts/screen_o2.sbatch",
+    "sha256": "ca458faec5142f8fcf4f73c6ad0ba5252ded9e10f5950335779e99b385ee93cc"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/screen_resources.py",
+    "collected_file": "02_native_docking/scripts/screen_resources.py",
+    "sha256": "b72210d6b364ff3800a88bd8d5ee3ecfcbc76782e065cb038ecba7c44fcb6695"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/setup_amber_pilot.py",
+    "collected_file": "02_native_docking/scripts/setup_amber_pilot.py",
+    "sha256": "e015390098e2692d75384dc495b1bc9380f296d4eb611035a43ad1bf065bc84f"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/check_repe_amber.py",
+    "collected_file": "02_native_docking/scripts/check_repe_amber.py",
+    "sha256": "936fbdac78c1982ffa0b838830844c21be0256a164986512281f688ba6f1a590"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/check_repe_stability.py",
+    "collected_file": "02_native_docking/scripts/check_repe_stability.py",
+    "sha256": "a96ba711225ef7772f411e86b10f06562731b6620c6e42d36e2544f3b15ed0ff"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/model_repe_loops.py",
+    "collected_file": "02_native_docking/scripts/model_repe_loops.py",
+    "sha256": "43af48a118d07400cf95c90a7c98befcd77f2c9a5f7df189d1d89433c3e585ea"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/prepare_repe_backbone.py",
+    "collected_file": "02_native_docking/scripts/prepare_repe_backbone.py",
+    "sha256": "0bf2ff4b56f1ba9bc4731e951e48f2e4b65cf0adf181fdf571489aece93e6418"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/repe_screen_review.py",
+    "collected_file": "02_native_docking/scripts/repe_screen_review.py",
+    "sha256": "c2bb9409f887e77ce8daef7a925dd5d3c0713fe0f9ee42d6fcadbd821a27d3e8"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/repe_structure.py",
+    "collected_file": "02_native_docking/scripts/repe_structure.py",
+    "sha256": "d7d9944cb6c9d35c2cd16e4b0506a58fd53c273a95858a7cec64f594010dfcca"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/validate_repe_backbone.py",
+    "collected_file": "02_native_docking/scripts/validate_repe_backbone.py",
+    "sha256": "b599b9324b7c3bc111efb66732b813680d4209460928db45caa4980aa68c47fe"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "scripts/refine_repe_dimer.py",
+    "collected_file": "02_native_docking/scripts/refine_repe_dimer.py",
+    "sha256": "6857842aaa4e735186a5356a426d8d01260df30b69e8a669ff53245ecb7955cc"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "amber/pilots/repe_repair_check_o2.sbatch",
+    "collected_file": "02_native_docking/amber/pilots/repe_repair_check_o2.sbatch",
+    "sha256": "852a483a1a6071990b55806b49185e38bea54979ab2df7155c675eb1e4b11670"
+  },
+  {
+    "run": "repe_dimer_linker_md3_20261025",
+    "original_file": "amber/pilots/repe_stability_o2.sbatch",
+    "collected_file": "02_native_docking/amber/pilots/repe_stability_o2.sbatch",
+    "sha256": "f9290979846b679553fafce74b1f1debc4fb29811820b539b3097b5130a7b8f8"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "Snakefile",
+    "collected_file": "02_native_docking/Snakefile",
+    "sha256": "51c628a482e3a37558c6b2c7431933f751368855ef11fc3e9bffcaded6f42651"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "amber/Snakefile",
+    "collected_file": "02_native_docking/amber/Snakefile",
+    "sha256": "b93acc39ed206dcf0d48c4dc1ca4a05dbc1d87466c306ddaf392b6d353be564f"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "amber/config.yaml",
+    "collected_file": "02_native_docking/amber/config.yaml",
+    "sha256": "4d304b188b39f80ccd9a056b5a4310461d6e4b9246e58319831eb05b601d7d3a"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "amber/environment.yaml",
+    "collected_file": "02_native_docking/amber/environment.yaml",
+    "sha256": "9f4596649f33e7627bdd7c92b61dd4877aec4be8cd117b2a4982dd4cf1a1c67f"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "amber/inline_rescore.smk",
+    "collected_file": "02_native_docking/amber/inline_rescore.smk",
+    "sha256": "4d6b774e4daafd4c7476fcd84fb66fed5b373432f2086e78f099bcb05912d5e6"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/aggregate_results.py",
+    "collected_file": "02_native_docking/scripts/aggregate_results.py",
+    "sha256": "023179ce19b9ae7d5e943336fef9073a7bcb8b6a91bbdcf089351c6a3ab2d61e"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/amber_cascade_o2.py",
+    "collected_file": "02_native_docking/run_variants/repa_md3_20261023/scripts/amber_cascade_o2.py",
+    "sha256": "3cce5dd37888fd48ca7a28375849ae73c10fc9013d288cc2237c677bc41a4787"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/amber_workflow.py",
+    "collected_file": "02_native_docking/scripts/amber_workflow.py",
+    "sha256": "cdbe6a3fcd8c750e9fc2664abc6ed1fe5eacb5ef352be4493ac48ef44725e6d5"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/analyze_results.py",
+    "collected_file": "02_native_docking/scripts/analyze_results.py",
+    "sha256": "44732a4a444a2e3418b5830684052ba21bb1507f94eed115cb2ec5ac05f80f04"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/build_pocket_manifest.py",
+    "collected_file": "02_native_docking/scripts/build_pocket_manifest.py",
+    "sha256": "0588b9ba2c933b2a5a6428697cdd7b67d3c3029b399ad66d6fb565d7f86ee365"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/dock.py",
+    "collected_file": "02_native_docking/scripts/dock.py",
+    "sha256": "1e2d8d1e4c4807faae4f608299e74c10f538ec0309edb04bfd7575a159f88e60"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/dock_gnina.py",
+    "collected_file": "02_native_docking/scripts/dock_gnina.py",
+    "sha256": "476fd3b9eb089c324fa412ca4405c19f8f8bf6bff9016ed44acddd880d61f620"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/make_histogram.py",
+    "collected_file": "02_native_docking/scripts/make_histogram.py",
+    "sha256": "c418f1f74e690f5eedef6d071f510522732f3d100825906f036429f8f94c3659"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/prepare_gnina_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_gnina_ligand.py",
+    "sha256": "3d57eabc2a14c931e8b37634c3b5e04b527a75d7a9b24972d907ef4e731b35ed"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/prepare_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_ligand.py",
+    "sha256": "c0b43021884f50b08b58b157fb8f631dc0b8168969d05b8a025418307e9fefde"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/prepare_receptor.py",
+    "collected_file": "02_native_docking/scripts/prepare_receptor.py",
+    "sha256": "3f9cee2a506a9f895fbbf2ae1b14435e973225d5e0e8212d02eaefbc4caf8a73"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/prepare_screen_library.py",
+    "collected_file": "02_native_docking/scripts/prepare_screen_library.py",
+    "sha256": "bba7f7b8bb2518cd7a04f085908a8ba23a303da80383b6aa7aa396073489b3a3"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/repair_repe_dimer.py",
+    "collected_file": "02_native_docking/scripts/repair_repe_dimer.py",
+    "sha256": "e4d8a2f09166a0520c13921fed3a7d664b226646b727102b62d6dbe6cce2db3c"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/run_amber_ensemble.py",
+    "collected_file": "02_native_docking/scripts/run_amber_ensemble.py",
+    "sha256": "81c72e33a7091eb2abae7066282321cf7aad9967b7729854e6ac934adc3404d4"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/screen_cascade.py",
+    "collected_file": "02_native_docking/scripts/screen_cascade.py",
+    "sha256": "506bf76cbbfc8f7e8d7261e54003a7f0a19baab7e9a598204707af8b5b1b8b72"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/screen_config.py",
+    "collected_file": "02_native_docking/scripts/screen_config.py",
+    "sha256": "0e855832a0838e9ffa7eebc1175d190780cef30b422a1e68bf7a6bffc909a444"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/screen_o2.py",
+    "collected_file": "02_native_docking/run_variants/repa_md3_20261023/scripts/screen_o2.py",
+    "sha256": "652d6feb5ea255c21ce4ce12330ce395cad90cbce8c2de62090ed078a6aa2bf2"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/screen_o2.sbatch",
+    "collected_file": "02_native_docking/scripts/screen_o2.sbatch",
+    "sha256": "ca458faec5142f8fcf4f73c6ad0ba5252ded9e10f5950335779e99b385ee93cc"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/screen_resources.py",
+    "collected_file": "02_native_docking/scripts/screen_resources.py",
+    "sha256": "b72210d6b364ff3800a88bd8d5ee3ecfcbc76782e065cb038ecba7c44fcb6695"
+  },
+  {
+    "run": "repa_md3_20261023",
+    "original_file": "scripts/setup_amber_pilot.py",
+    "collected_file": "02_native_docking/scripts/setup_amber_pilot.py",
+    "sha256": "e015390098e2692d75384dc495b1bc9380f296d4eb611035a43ad1bf065bc84f"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "Snakefile",
+    "collected_file": "02_native_docking/Snakefile",
+    "sha256": "51c628a482e3a37558c6b2c7431933f751368855ef11fc3e9bffcaded6f42651"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "amber/Snakefile",
+    "collected_file": "02_native_docking/amber/Snakefile",
+    "sha256": "b93acc39ed206dcf0d48c4dc1ca4a05dbc1d87466c306ddaf392b6d353be564f"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "amber/config.yaml",
+    "collected_file": "02_native_docking/amber/config.yaml",
+    "sha256": "4d304b188b39f80ccd9a056b5a4310461d6e4b9246e58319831eb05b601d7d3a"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "amber/environment.yaml",
+    "collected_file": "02_native_docking/amber/environment.yaml",
+    "sha256": "9f4596649f33e7627bdd7c92b61dd4877aec4be8cd117b2a4982dd4cf1a1c67f"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "amber/inline_rescore.smk",
+    "collected_file": "02_native_docking/amber/inline_rescore.smk",
+    "sha256": "4d6b774e4daafd4c7476fcd84fb66fed5b373432f2086e78f099bcb05912d5e6"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/aggregate_results.py",
+    "collected_file": "02_native_docking/scripts/aggregate_results.py",
+    "sha256": "023179ce19b9ae7d5e943336fef9073a7bcb8b6a91bbdcf089351c6a3ab2d61e"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/amber_cascade_o2.py",
+    "collected_file": "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/amber_cascade_o2.py",
+    "sha256": "af6d5953d135442f9edffc3cc2d7e85026cb4c61a79862099c959288109a4962"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/amber_workflow.py",
+    "collected_file": "02_native_docking/scripts/amber_workflow.py",
+    "sha256": "cdbe6a3fcd8c750e9fc2664abc6ed1fe5eacb5ef352be4493ac48ef44725e6d5"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/analyze_results.py",
+    "collected_file": "02_native_docking/scripts/analyze_results.py",
+    "sha256": "44732a4a444a2e3418b5830684052ba21bb1507f94eed115cb2ec5ac05f80f04"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/build_pocket_manifest.py",
+    "collected_file": "02_native_docking/scripts/build_pocket_manifest.py",
+    "sha256": "0588b9ba2c933b2a5a6428697cdd7b67d3c3029b399ad66d6fb565d7f86ee365"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/dock.py",
+    "collected_file": "02_native_docking/scripts/dock.py",
+    "sha256": "1e2d8d1e4c4807faae4f608299e74c10f538ec0309edb04bfd7575a159f88e60"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/dock_gnina.py",
+    "collected_file": "02_native_docking/scripts/dock_gnina.py",
+    "sha256": "476fd3b9eb089c324fa412ca4405c19f8f8bf6bff9016ed44acddd880d61f620"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/make_histogram.py",
+    "collected_file": "02_native_docking/scripts/make_histogram.py",
+    "sha256": "c418f1f74e690f5eedef6d071f510522732f3d100825906f036429f8f94c3659"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/prepare_gnina_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_gnina_ligand.py",
+    "sha256": "3d57eabc2a14c931e8b37634c3b5e04b527a75d7a9b24972d907ef4e731b35ed"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/prepare_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_ligand.py",
+    "sha256": "c0b43021884f50b08b58b157fb8f631dc0b8168969d05b8a025418307e9fefde"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/prepare_receptor.py",
+    "collected_file": "02_native_docking/scripts/prepare_receptor.py",
+    "sha256": "3f9cee2a506a9f895fbbf2ae1b14435e973225d5e0e8212d02eaefbc4caf8a73"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/prepare_screen_library.py",
+    "collected_file": "02_native_docking/scripts/prepare_screen_library.py",
+    "sha256": "bba7f7b8bb2518cd7a04f085908a8ba23a303da80383b6aa7aa396073489b3a3"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/repair_repe_dimer.py",
+    "collected_file": "02_native_docking/scripts/repair_repe_dimer.py",
+    "sha256": "e4d8a2f09166a0520c13921fed3a7d664b226646b727102b62d6dbe6cce2db3c"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/run_amber_ensemble.py",
+    "collected_file": "02_native_docking/scripts/run_amber_ensemble.py",
+    "sha256": "81c72e33a7091eb2abae7066282321cf7aad9967b7729854e6ac934adc3404d4"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/screen_cascade.py",
+    "collected_file": "02_native_docking/scripts/screen_cascade.py",
+    "sha256": "506bf76cbbfc8f7e8d7261e54003a7f0a19baab7e9a598204707af8b5b1b8b72"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/screen_config.py",
+    "collected_file": "02_native_docking/scripts/screen_config.py",
+    "sha256": "0e855832a0838e9ffa7eebc1175d190780cef30b422a1e68bf7a6bffc909a444"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/screen_o2.py",
+    "collected_file": "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/screen_o2.py",
+    "sha256": "6b299382a908403becb899e2bd8f1d1513be0f64c9a7ec631be4dd1138b75384"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/screen_o2.sbatch",
+    "collected_file": "02_native_docking/scripts/screen_o2.sbatch",
+    "sha256": "ca458faec5142f8fcf4f73c6ad0ba5252ded9e10f5950335779e99b385ee93cc"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/screen_resources.py",
+    "collected_file": "02_native_docking/scripts/screen_resources.py",
+    "sha256": "b72210d6b364ff3800a88bd8d5ee3ecfcbc76782e065cb038ecba7c44fcb6695"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/setup_amber_pilot.py",
+    "collected_file": "02_native_docking/scripts/setup_amber_pilot.py",
+    "sha256": "e015390098e2692d75384dc495b1bc9380f296d4eb611035a43ad1bf065bc84f"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/check_repe_amber.py",
+    "collected_file": "02_native_docking/scripts/check_repe_amber.py",
+    "sha256": "936fbdac78c1982ffa0b838830844c21be0256a164986512281f688ba6f1a590"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/check_repe_stability.py",
+    "collected_file": "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/check_repe_stability.py",
+    "sha256": "61a2830afc4e150b1cb58bdc9048a506d77dd037760803744f84e2081a6b7fd0"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/model_repe_loops.py",
+    "collected_file": "02_native_docking/scripts/model_repe_loops.py",
+    "sha256": "43af48a118d07400cf95c90a7c98befcd77f2c9a5f7df189d1d89433c3e585ea"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/prepare_repe_backbone.py",
+    "collected_file": "02_native_docking/scripts/prepare_repe_backbone.py",
+    "sha256": "0bf2ff4b56f1ba9bc4731e951e48f2e4b65cf0adf181fdf571489aece93e6418"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/repe_screen_review.py",
+    "collected_file": "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/repe_screen_review.py",
+    "sha256": "057148f0b1bfe3852b2a1cadb12ff88d3db9f8280a569197203b7bd8acd10d08"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/repe_structure.py",
+    "collected_file": "02_native_docking/scripts/repe_structure.py",
+    "sha256": "d7d9944cb6c9d35c2cd16e4b0506a58fd53c273a95858a7cec64f594010dfcca"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "scripts/validate_repe_backbone.py",
+    "collected_file": "02_native_docking/scripts/validate_repe_backbone.py",
+    "sha256": "b599b9324b7c3bc111efb66732b813680d4209460928db45caa4980aa68c47fe"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "amber/pilots/repe_repair_check_o2.sbatch",
+    "collected_file": "02_native_docking/amber/pilots/repe_repair_check_o2.sbatch",
+    "sha256": "852a483a1a6071990b55806b49185e38bea54979ab2df7155c675eb1e4b11670"
+  },
+  {
+    "run": "repe_r118_md3_20261024",
+    "original_file": "amber/pilots/repe_stability_o2.sbatch",
+    "collected_file": "02_native_docking/run_variants/repe_r118_md3_20261024/amber/pilots/repe_stability_o2.sbatch",
+    "sha256": "2657ebef52cc0ba826d05a542256ee9b48f9823ccfc5640d850e7d9ca3b9ed88"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "Snakefile",
+    "collected_file": "02_native_docking/Snakefile",
+    "sha256": "51c628a482e3a37558c6b2c7431933f751368855ef11fc3e9bffcaded6f42651"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "amber/Snakefile",
+    "collected_file": "02_native_docking/amber/Snakefile",
+    "sha256": "b93acc39ed206dcf0d48c4dc1ca4a05dbc1d87466c306ddaf392b6d353be564f"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "amber/config.yaml",
+    "collected_file": "02_native_docking/amber/config.yaml",
+    "sha256": "4d304b188b39f80ccd9a056b5a4310461d6e4b9246e58319831eb05b601d7d3a"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "amber/environment.yaml",
+    "collected_file": "02_native_docking/amber/environment.yaml",
+    "sha256": "9f4596649f33e7627bdd7c92b61dd4877aec4be8cd117b2a4982dd4cf1a1c67f"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "amber/inline_rescore.smk",
+    "collected_file": "02_native_docking/amber/inline_rescore.smk",
+    "sha256": "4d6b774e4daafd4c7476fcd84fb66fed5b373432f2086e78f099bcb05912d5e6"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/aggregate_results.py",
+    "collected_file": "02_native_docking/scripts/aggregate_results.py",
+    "sha256": "023179ce19b9ae7d5e943336fef9073a7bcb8b6a91bbdcf089351c6a3ab2d61e"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/amber_cascade_o2.py",
+    "collected_file": "02_native_docking/run_variants/repe_other_monomer_md3_20261024/scripts/amber_cascade_o2.py",
+    "sha256": "af6d5953d135442f9edffc3cc2d7e85026cb4c61a79862099c959288109a4962"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/amber_workflow.py",
+    "collected_file": "02_native_docking/scripts/amber_workflow.py",
+    "sha256": "cdbe6a3fcd8c750e9fc2664abc6ed1fe5eacb5ef352be4493ac48ef44725e6d5"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/analyze_results.py",
+    "collected_file": "02_native_docking/scripts/analyze_results.py",
+    "sha256": "44732a4a444a2e3418b5830684052ba21bb1507f94eed115cb2ec5ac05f80f04"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/build_pocket_manifest.py",
+    "collected_file": "02_native_docking/scripts/build_pocket_manifest.py",
+    "sha256": "0588b9ba2c933b2a5a6428697cdd7b67d3c3029b399ad66d6fb565d7f86ee365"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/dock.py",
+    "collected_file": "02_native_docking/scripts/dock.py",
+    "sha256": "1e2d8d1e4c4807faae4f608299e74c10f538ec0309edb04bfd7575a159f88e60"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/dock_gnina.py",
+    "collected_file": "02_native_docking/scripts/dock_gnina.py",
+    "sha256": "476fd3b9eb089c324fa412ca4405c19f8f8bf6bff9016ed44acddd880d61f620"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/make_histogram.py",
+    "collected_file": "02_native_docking/scripts/make_histogram.py",
+    "sha256": "c418f1f74e690f5eedef6d071f510522732f3d100825906f036429f8f94c3659"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/prepare_gnina_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_gnina_ligand.py",
+    "sha256": "3d57eabc2a14c931e8b37634c3b5e04b527a75d7a9b24972d907ef4e731b35ed"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/prepare_ligand.py",
+    "collected_file": "02_native_docking/scripts/prepare_ligand.py",
+    "sha256": "c0b43021884f50b08b58b157fb8f631dc0b8168969d05b8a025418307e9fefde"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/prepare_receptor.py",
+    "collected_file": "02_native_docking/scripts/prepare_receptor.py",
+    "sha256": "3f9cee2a506a9f895fbbf2ae1b14435e973225d5e0e8212d02eaefbc4caf8a73"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/prepare_screen_library.py",
+    "collected_file": "02_native_docking/scripts/prepare_screen_library.py",
+    "sha256": "bba7f7b8bb2518cd7a04f085908a8ba23a303da80383b6aa7aa396073489b3a3"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/repair_repe_dimer.py",
+    "collected_file": "02_native_docking/scripts/repair_repe_dimer.py",
+    "sha256": "e4d8a2f09166a0520c13921fed3a7d664b226646b727102b62d6dbe6cce2db3c"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/run_amber_ensemble.py",
+    "collected_file": "02_native_docking/scripts/run_amber_ensemble.py",
+    "sha256": "81c72e33a7091eb2abae7066282321cf7aad9967b7729854e6ac934adc3404d4"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/screen_cascade.py",
+    "collected_file": "02_native_docking/scripts/screen_cascade.py",
+    "sha256": "506bf76cbbfc8f7e8d7261e54003a7f0a19baab7e9a598204707af8b5b1b8b72"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/screen_config.py",
+    "collected_file": "02_native_docking/scripts/screen_config.py",
+    "sha256": "0e855832a0838e9ffa7eebc1175d190780cef30b422a1e68bf7a6bffc909a444"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/screen_o2.py",
+    "collected_file": "02_native_docking/run_variants/repe_other_monomer_md3_20261024/scripts/screen_o2.py",
+    "sha256": "6b299382a908403becb899e2bd8f1d1513be0f64c9a7ec631be4dd1138b75384"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/screen_o2.sbatch",
+    "collected_file": "02_native_docking/scripts/screen_o2.sbatch",
+    "sha256": "ca458faec5142f8fcf4f73c6ad0ba5252ded9e10f5950335779e99b385ee93cc"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/screen_resources.py",
+    "collected_file": "02_native_docking/scripts/screen_resources.py",
+    "sha256": "b72210d6b364ff3800a88bd8d5ee3ecfcbc76782e065cb038ecba7c44fcb6695"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/setup_amber_pilot.py",
+    "collected_file": "02_native_docking/scripts/setup_amber_pilot.py",
+    "sha256": "e015390098e2692d75384dc495b1bc9380f296d4eb611035a43ad1bf065bc84f"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/check_repe_amber.py",
+    "collected_file": "02_native_docking/scripts/check_repe_amber.py",
+    "sha256": "936fbdac78c1982ffa0b838830844c21be0256a164986512281f688ba6f1a590"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/check_repe_stability.py",
+    "collected_file": "02_native_docking/scripts/check_repe_stability.py",
+    "sha256": "a96ba711225ef7772f411e86b10f06562731b6620c6e42d36e2544f3b15ed0ff"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/model_repe_loops.py",
+    "collected_file": "02_native_docking/scripts/model_repe_loops.py",
+    "sha256": "43af48a118d07400cf95c90a7c98befcd77f2c9a5f7df189d1d89433c3e585ea"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/prepare_repe_backbone.py",
+    "collected_file": "02_native_docking/scripts/prepare_repe_backbone.py",
+    "sha256": "0bf2ff4b56f1ba9bc4731e951e48f2e4b65cf0adf181fdf571489aece93e6418"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/repe_screen_review.py",
+    "collected_file": "02_native_docking/run_variants/repe_other_monomer_md3_20261024/scripts/repe_screen_review.py",
+    "sha256": "057148f0b1bfe3852b2a1cadb12ff88d3db9f8280a569197203b7bd8acd10d08"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/repe_structure.py",
+    "collected_file": "02_native_docking/scripts/repe_structure.py",
+    "sha256": "d7d9944cb6c9d35c2cd16e4b0506a58fd53c273a95858a7cec64f594010dfcca"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/validate_repe_backbone.py",
+    "collected_file": "02_native_docking/scripts/validate_repe_backbone.py",
+    "sha256": "b599b9324b7c3bc111efb66732b813680d4209460928db45caa4980aa68c47fe"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "scripts/refine_repe_dimer.py",
+    "collected_file": "02_native_docking/scripts/refine_repe_dimer.py",
+    "sha256": "6857842aaa4e735186a5356a426d8d01260df30b69e8a669ff53245ecb7955cc"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "amber/pilots/repe_repair_check_o2.sbatch",
+    "collected_file": "02_native_docking/amber/pilots/repe_repair_check_o2.sbatch",
+    "sha256": "852a483a1a6071990b55806b49185e38bea54979ab2df7155c675eb1e4b11670"
+  },
+  {
+    "run": "repe_other_monomer_md3_20261024",
+    "original_file": "amber/pilots/repe_stability_o2.sbatch",
+    "collected_file": "02_native_docking/amber/pilots/repe_stability_o2.sbatch",
+    "sha256": "f9290979846b679553fafce74b1f1debc4fb29811820b539b3097b5130a7b8f8"
+  }
+]

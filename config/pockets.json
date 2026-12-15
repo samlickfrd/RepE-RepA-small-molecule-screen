@@ -1,0 +1,116 @@
+[
+  {
+    "name": "RepE_dimerization",
+    "protein": "RepE",
+    "pocket": "dimerization",
+    "state": "monomer",
+    "receptor": "data/1rep_protein_only.pdb",
+    "center": [
+      8.76,
+      44.27,
+      60.33
+    ],
+    "size": [
+      20,
+      20,
+      20
+    ],
+    "description": "Existing residue-118 interface site.",
+    "DNA_context": "PyMol/RepE_monomer.cif"
+  },
+  {
+    "name": "RepE_linker_monomer",
+    "protein": "RepE",
+    "pocket": "linker_monomer",
+    "state": "monomer",
+    "receptor": "data/1rep_protein_only.pdb",
+    "center": [
+      21.958,
+      48.991,
+      30.443
+    ],
+    "size": [
+      20,
+      18,
+      20
+    ],
+    "description": "Exploratory monomer linker cleft near residues 146-153; poor fpocket score; conformational switching role unconfirmed.",
+    "DNA_context": "PyMol/RepE_monomer.cif"
+  },
+  {
+    "name": "RepE_linker_dimer_B",
+    "protein": "RepE",
+    "pocket": "linker_dimer_B",
+    "state": "dimer",
+    "receptor": "data/2z9o_completed_sidechains.pdb",
+    "center": [
+      49.602,
+      -21.753,
+      64.06
+    ],
+    "size": [
+      20,
+      18,
+      16
+    ],
+    "description": "Exploratory linker cavity near chain B residues 152-156; observed conformation-dependent geometry; ligand effect untested. Missing crystal heavy atoms completed with PDBFixer; resolved coordinates preserved.",
+    "DNA_context": "PyMol/RepE_dimer.cif"
+  },
+  {
+    "name": "RepE_dna_ntd_monomer",
+    "protein": "RepE",
+    "pocket": "dna_ntd_monomer",
+    "state": "monomer",
+    "receptor": "data/1rep_protein_only.pdb",
+    "center": [
+      -7.918,
+      46.173,
+      48.455
+    ],
+    "size": [
+      16.0,
+      16.0,
+      18.0
+    ],
+    "description": "Exploratory N-terminal iteron-DNA groove used by the RepE monomer, targeting reduced replication initiation/PCN. fpocket 8, druggability 0; DNA intentionally overlaps this box. R118P crystal receptor; native R118 used in Boltz. No inhibition or monomer selectivity established.",
+    "DNA_context": "PyMol/RepE_monomer.cif"
+  },
+  {
+    "name": "RepA_e83_single",
+    "protein": "RepA",
+    "pocket": "e83_single",
+    "state": "monomer",
+    "receptor": "data/repA_pSC101_boltz_single_model0.pdb",
+    "center": [
+      -15.464,
+      -4.115,
+      7.39
+    ],
+    "size": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "description": "Recurring monomer-model cleft near E83; interface-adjacent, mechanism unvalidated. Exploratory Boltz model; literature-guided DNA marker exclusion passed, full DNA-contact overlap and switching mechanism unvalidated.",
+    "DNA_context": null
+  },
+  {
+    "name": "RepA_r43_n99_e115_dimer",
+    "protein": "RepA",
+    "pocket": "r43_n99_e115_dimer",
+    "state": "dimer",
+    "receptor": "data/repA_pSC101_boltz_dimer_model1_tail_rotamers.pdb",
+    "center": [
+      3.415,
+      -6.088,
+      -5.884
+    ],
+    "size": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "description": "Exploratory R43/R46/N99/E115 interface cavity in intact two-chain Boltz sample 1. K240 tail rotamers corrected for preparation; backbone and pocket coordinates unchanged. Low fpocket druggability; literature-guided DNA marker exclusion, full contact map and switching mechanism unvalidated.",
+    "DNA_context": null
+  }
+]

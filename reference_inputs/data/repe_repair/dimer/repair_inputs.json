@@ -1,0 +1,127 @@
+{
+  "form": "dimer",
+  "source": "data/2z9o_completed_sidechains.pdb",
+  "source_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+  "sequences": {
+    "A": "MAETAVINHKKRKNSPRIVQSNDLTEAAYSLSRDQKRMLYLFVDQIRKSDGTLQEHDGICEIHVAKYAEIFGLTSAEASKDIRQALKSFAGKEVVFYRPEEDAGDEKGYESFPWFIKRAHSPSRGLYSVHINPYLIPFFIGLQNRFTQFRLSETKEITNPYAMRLYESLCQYRKPDGSGIVSLKIDWIIERYQLPQSYQRMPDFRRRFLQVCVNEINSRTPMRLSYIEKKKGRQTTHIVFSFRDITSMTTG",
+    "B": "MAETAVINHKKRKNSPRIVQSNDLTEAAYSLSRDQKRMLYLFVDQIRKSDGTLQEHDGICEIHVAKYAEIFGLTSAEASKDIRQALKSFAGKEVVFYRPEEDAGDEKGYESFPWFIKRAHSPSRGLYSVHINPYLIPFFIGLQNRFTQFRLSETKEITNPYAMRLYESLCQYRKPDGSGIVSLKIDWIIERYQLPQSYQRMPDFRRRFLQVCVNEINSRTPMRLSYIEKKKGRQTTHIVFSFRDITSMTTG"
+  },
+  "chains": [
+    "A",
+    "B"
+  ],
+  "missing_residues": {
+    "A": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "B": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      248,
+      249,
+      250,
+      251
+    ]
+  },
+  "loop_regions": [
+    [
+      "A",
+      1,
+      20
+    ],
+    [
+      "A",
+      48,
+      56
+    ],
+    [
+      "B",
+      1,
+      19
+    ],
+    [
+      "B",
+      47,
+      56
+    ],
+    [
+      "B",
+      248,
+      251
+    ]
+  ],
+  "additional_atoms_to_build": [],
+  "pocket_boxes": {
+    "RepE_linker_dimer_B": {
+      "center": [
+        49.602,
+        -21.753,
+        64.06
+      ],
+      "size": [
+        20,
+        18,
+        16
+      ]
+    }
+  },
+  "mutation_policy": "Preserve native R118 in both chains",
+  "fixed_atoms": "All experimentally/template-resolved heavy atoms; only absent residues/atoms may move",
+  "status": "inputs_prepared_not_modeled",
+  "approved_for_production_MD": false
+}

@@ -1,0 +1,41 @@
+{
+  "status": "exploratory_screening_enabled",
+  "O2_job_id": 56733176,
+  "boltz_version": "2.2.1",
+  "sequence_provenance": "data/repA_pSC101_reference_provenance.json",
+  "DNA_assessment": "data/repA_DNA_overlap_assessment.json",
+  "biological_switch_validated": false,
+  "complete_DNA_contact_mapping": false,
+  "receptors": {
+    "repA_pSC101_boltz_single_model0.pdb": {
+      "source_model": "repa_single_chain_model_0.pdb",
+      "sha256": "48062f6b6a8025f2847ed3cac543cbdb3c4648d4e2b7cd92527776796839bb58"
+    },
+    "repA_pSC101_boltz_dimer_model1.pdb": {
+      "source_model": "repa_two_chain_model_1.pdb",
+      "sha256": "93bb8cdc0d624ecaec06c85f29b9aed2fcebf4556a0ea2bfd22930c272c02926"
+    },
+    "repA_pSC101_boltz_dimer_model1_tail_rotamers.pdb": {
+      "source_model": "repa_two_chain_model_1.pdb",
+      "sha256": "f3db13fef4a8812d32912d5eac79832e2e5f7f0e8d375d1e686754fb105ca39c",
+      "repair_record": "data/repA_tail_rotamer_repair.json",
+      "backbone_and_pocket_coordinates_preserved": true
+    }
+  },
+  "pocket_source": {
+    "e83_single": {
+      "model": "repa_single_chain_model_0.pdb",
+      "fpocket_id": 1,
+      "mean_lining_plddt": 90.09,
+      "fpocket_druggability": 0.023
+    },
+    "r43_n99_e115_dimer": {
+      "model": "repa_two_chain_model_1.pdb",
+      "fpocket_id": 3,
+      "mean_lining_plddt": 91.62,
+      "fpocket_druggability": 0.003,
+      "receptor_modification": "K240 side-chain rotamers only, both chains; eight moved heavy atoms total."
+    }
+  },
+  "active_dimer_receptor": "data/repA_pSC101_boltz_dimer_model1_tail_rotamers.pdb"
+}

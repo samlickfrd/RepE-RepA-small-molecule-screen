@@ -1,0 +1,40 @@
+RepA screening enablement and DNA-binding assessment
+==================================================
+
+Decision: enable e83_single and r43_n99_e115_dimer for exploratory screening.
+Exclude the reviewed E83 two-chain box because it overlaps the L70 analysis window.
+
+Evidence: Fueki and Yamaguchi (2001) discuss L70 in the presumed DNA-binding helix and propose a DNA-binding contribution around residues 210–214. The same work places E83 and E115 opposite the inferred DNA-binding surfaces using RepE comparisons. These are functional/homology arguments, not atomic RepA–DNA contacts. The 64–76 window used here is an analyst-selected buffer around L70. Our reference contains KRGRP at 210–214, whereas that paper prints KEGRP. Neither motif identity nor exact DNA contacts are assumed.
+
+Datta et al. (1999) map DnaB interaction to 64–142 and study mutations at 124/125/128/129. Those mutation sites are also measured below. Avoiding these four sites does not exclude other effects on DnaB recruitment. Thompson et al. (2018) provide the copy-number mutation rationale for the candidate interface regions, through a homology-model hypothesis rather than a solved RepA structure.
+
+Geometry (minimum heavy-atom distance to the entire rectangular docking box):
+
+e83_adjacent_single — enabled_exploratory
+  L70: 18.64 Å; 0 atoms inside
+  L70_analysis_window_64_76: 9.96 Å; 0 atoms inside
+  proposed_DNA_motif_210_214: 9.40 Å; 0 atoms inside
+  DnaB_mutagenesis_124_125_128_129: 3.58 Å; 0 atoms inside
+
+e83_adjacent_two_chain — excluded_L70_window_box_overlap
+  L70: 4.07 Å; 0 atoms inside
+  L70_analysis_window_64_76: 0.00 Å; 11 atoms inside
+  proposed_DNA_motif_210_214: 16.97 Å; 0 atoms inside
+  DnaB_mutagenesis_124_125_128_129: 6.16 Å; 0 atoms inside
+
+r43_n99_e115_two_chain — enabled_exploratory
+  L70: 9.52 Å; 0 atoms inside
+  L70_analysis_window_64_76: 5.17 Å; 0 atoms inside
+  proposed_DNA_motif_210_214: 31.59 Å; 0 atoms inside
+  DnaB_mutagenesis_124_125_128_129: 9.83 Å; 0 atoms inside
+
+Interpretation: two selected boxes exclude the mapped markers and L70 window, which supports exploratory use. This does not establish absence of all DNA-binding contacts, ligand selectivity, or a monomer-to-dimer switching mechanism. Neither a new prediction nor biological validation is represented by enabling the launcher.
+
+Receptors: protein-only exports of Boltz single-chain sample 0 (unmodified) and intact two-chain sample 1 (K240 tail rotamers adjusted as recorded below). All chains match the 316-aa reference. The latter avoids the extra, inconsistent C-terminal contact seen in sample 0. Use the entire two-chain receptor for the interface box. Cofolding continues to use the native reference sequence.
+
+Sources:
+https://www.jstage.jst.go.jp/article/biochemistry1922/130/3/130_3_399/_pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC15095/
+https://www.nature.com/articles/s41598-018-20016-w
+
+Docking preparation check: raw two-chain sample 1 contains an overlapping K240 NZ / W297 O atom pair in each chain (0.74 and 0.97 Å). Adjusting only Lys240 chi1–chi4 torsions resolves the severe clashes. Exactly CG, CD, CE and NZ moved in each chain; all backbone and pocket coordinates remain unchanged. The repaired full dimer passes Meeko without deleting residues or forgiving extra bonds. Raw sample 2 also fails preparation and was not substituted. See repA_tail_rotamer_repair.json for the deterministic rotamer selection and measured distances. This is side-chain repair, not energy minimization or biological validation.

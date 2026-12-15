@@ -1,0 +1,17 @@
+{
+  "source_files_copied": 172,
+  "byte_preserving_copies": true,
+  "python_syntax_checked": 85,
+  "shell_syntax_checked": 7,
+  "source_files_changed": false,
+  "jobs_submitted_or_cancelled": false,
+  "GitHub_repository_created": false,
+  "scientific_rerun_performed": false,
+  "pure_selection_tests_passed": 5,
+  "cofold_identity_and_six_pocket_tests_passed": 2,
+  "portable_wrapper_matches_exact_production_function": true,
+  "portable_wrapper_refuses_existing_output": true,
+  "portable_wrapper_rejects_native_pooled_CNN_schema": true,
+  "credential_pattern_scan": "No matching private-key, GitHub-token, AWS-access-key or literal MODELLER-license patterns found",
+  "SDF_converter_added": "Frozen-source hash verified; raw SDF conversion receipt unavailable"
+}

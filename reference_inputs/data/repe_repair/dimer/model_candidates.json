@@ -1,0 +1,23 @@
+{
+  "candidates": [
+    {
+      "file": "refined.pdb",
+      "failure": null,
+      "DOPE_score": -55407.96484375
+    }
+  ],
+  "source_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+  "method": {
+    "method": "Combine chain A and chain B loop hypotheses while preserving their shared template frame",
+    "chain_a_sha256": "232aebfb45e1b937323a772e4d2ab5b75305f3b54db9aeb26ca3dd7e01e69d79",
+    "chain_b_sha256": "b4a1b48e07618db32e66b5fcaafcae20e8a499a1901a99335d5e42edb2fea1a8",
+    "combined_sha256": "4e96fb0120777592c3b3a636651feec0c90c15491363eac22beb6f988f17d65c",
+    "template_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+    "refinement_selection": "Only missing chain B residues 47..56 may move",
+    "extra_restraint": "Non-proline B46-B47 peptide omega: trans, Gaussian SD 5 degrees",
+    "approved_for_production_MD": false
+  },
+  "seed": -2024,
+  "status": "require_geometry_and_AMBER_validation",
+  "approved_for_production_MD": false
+}

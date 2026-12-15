@@ -1,0 +1,1578 @@
+{
+  "status": "geometry_passed_pending_AMBER",
+  "approved_for_production_MD": false,
+  "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+  "modeled_residue_ranges": [
+    [
+      "C",
+      1,
+      14
+    ],
+    [
+      "C",
+      50,
+      55
+    ],
+    [
+      "C",
+      98,
+      109
+    ],
+    [
+      "C",
+      247,
+      251
+    ]
+  ],
+  "mutation_policy": "Preserve crystallographic R118P",
+  "geometry_passing_candidates": 3,
+  "candidates": [
+    {
+      "file": "completed.BL00010001.pdb",
+      "DOPE_score": -1984.111572265625,
+      "candidate": "alternatives/completed.BL00010001.pdb",
+      "reference": "template.pdb",
+      "status": "geometry_passed_pending_AMBER",
+      "approved_for_production_MD": false,
+      "core_maximum_displacement_angstrom": 0.0,
+      "new_heavy_atoms": 286,
+      "issues": [],
+      "inherited_geometry_warnings": [],
+      "new_residues_inside_pocket_boxes": {
+        "RepE_dimerization": [],
+        "RepE_linker_monomer": [
+          [
+            "C",
+            3
+          ],
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ],
+          [
+            "C",
+            11
+          ],
+          [
+            "C",
+            12
+          ]
+        ],
+        "RepE_dna_ntd_monomer": []
+      },
+      "limits": [
+        "Modeled loops/termini are hypotheses, not experimentally resolved coordinates",
+        "Passing this geometry screen still requires AMBER preparation/minimization and pocket inspection"
+      ],
+      "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+      "candidate_sha256": "2819b38fc706c8fefca6f94459e88b9e88d5268d7f36adcc87ef47d47f9ed1a6",
+      "mutation_policy": "Preserve crystallographic R118P",
+      "equivalent_atom_name_permutations": [
+        {
+          "chain": "C",
+          "number": 23,
+          "residue": "ASP",
+          "swapped_atom_pairs": [
+            [
+              "OD1",
+              "OD2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 42,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 61,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 67,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 69,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 71,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 77,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 89,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 96,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 112,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 139,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 149,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 153,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 161,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 166,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 172,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 176,
+          "residue": "ASP",
+          "swapped_atom_pairs": [
+            [
+              "OD1",
+              "OD2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 198,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 204,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 208,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 226,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 240,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 242,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        }
+      ]
+    },
+    {
+      "file": "completed.BL00020001.pdb",
+      "DOPE_score": -1575.182373046875,
+      "candidate": "alternatives/completed.BL00020001.pdb",
+      "reference": "template.pdb",
+      "status": "geometry_passed_pending_AMBER",
+      "approved_for_production_MD": false,
+      "core_maximum_displacement_angstrom": 0.0,
+      "new_heavy_atoms": 286,
+      "issues": [],
+      "inherited_geometry_warnings": [],
+      "new_residues_inside_pocket_boxes": {
+        "RepE_dimerization": [],
+        "RepE_linker_monomer": [
+          [
+            "C",
+            4
+          ],
+          [
+            "C",
+            5
+          ],
+          [
+            "C",
+            6
+          ],
+          [
+            "C",
+            8
+          ],
+          [
+            "C",
+            9
+          ],
+          [
+            "C",
+            10
+          ],
+          [
+            "C",
+            11
+          ],
+          [
+            "C",
+            12
+          ],
+          [
+            "C",
+            13
+          ],
+          [
+            "C",
+            14
+          ],
+          [
+            "C",
+            248
+          ]
+        ],
+        "RepE_dna_ntd_monomer": []
+      },
+      "limits": [
+        "Modeled loops/termini are hypotheses, not experimentally resolved coordinates",
+        "Passing this geometry screen still requires AMBER preparation/minimization and pocket inspection"
+      ],
+      "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+      "candidate_sha256": "923262bfdba689d55aef160f272dc12e9ee78ee0e318663a8f17b7d2c6ecf119",
+      "mutation_policy": "Preserve crystallographic R118P",
+      "equivalent_atom_name_permutations": [
+        {
+          "chain": "C",
+          "number": 23,
+          "residue": "ASP",
+          "swapped_atom_pairs": [
+            [
+              "OD1",
+              "OD2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 42,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 61,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 67,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 69,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 71,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 77,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 89,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 96,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 112,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 139,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 149,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 153,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 161,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 166,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 172,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 176,
+          "residue": "ASP",
+          "swapped_atom_pairs": [
+            [
+              "OD1",
+              "OD2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 198,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 204,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 208,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 226,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 240,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 242,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        }
+      ]
+    },
+    {
+      "file": "completed.BL00030001.pdb",
+      "DOPE_score": -2239.512451171875,
+      "candidate": "alternatives/completed.BL00030001.pdb",
+      "reference": "template.pdb",
+      "status": "geometry_passed_pending_AMBER",
+      "approved_for_production_MD": false,
+      "core_maximum_displacement_angstrom": 0.0,
+      "new_heavy_atoms": 286,
+      "issues": [],
+      "inherited_geometry_warnings": [],
+      "new_residues_inside_pocket_boxes": {
+        "RepE_dimerization": [],
+        "RepE_linker_monomer": [],
+        "RepE_dna_ntd_monomer": []
+      },
+      "limits": [
+        "Modeled loops/termini are hypotheses, not experimentally resolved coordinates",
+        "Passing this geometry screen still requires AMBER preparation/minimization and pocket inspection"
+      ],
+      "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+      "candidate_sha256": "d7082d67f950c15a1649a44cda037c77cff9ef69ccedee53a87b2c1276f0ff48",
+      "mutation_policy": "Preserve crystallographic R118P",
+      "equivalent_atom_name_permutations": [
+        {
+          "chain": "C",
+          "number": 23,
+          "residue": "ASP",
+          "swapped_atom_pairs": [
+            [
+              "OD1",
+              "OD2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 42,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 61,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 67,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 69,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 71,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 77,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 89,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 96,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 112,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 139,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 149,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 153,
+          "residue": "GLU",
+          "swapped_atom_pairs": [
+            [
+              "OE1",
+              "OE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 161,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 166,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 172,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 176,
+          "residue": "ASP",
+          "swapped_atom_pairs": [
+            [
+              "OD1",
+              "OD2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 198,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 204,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 208,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 226,
+          "residue": "TYR",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 240,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        },
+        {
+          "chain": "C",
+          "number": 242,
+          "residue": "PHE",
+          "swapped_atom_pairs": [
+            [
+              "CD1",
+              "CD2"
+            ],
+            [
+              "CE1",
+              "CE2"
+            ]
+          ],
+          "maximum_displacement_after_relabeling_angstrom": 0.0
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "file": "completed.BL00030001.pdb",
+    "DOPE_score": -2239.512451171875,
+    "candidate": "selected.pdb",
+    "reference": "template.pdb",
+    "status": "geometry_passed_pending_AMBER",
+    "approved_for_production_MD": false,
+    "core_maximum_displacement_angstrom": 0.0,
+    "new_heavy_atoms": 286,
+    "issues": [],
+    "inherited_geometry_warnings": [],
+    "new_residues_inside_pocket_boxes": {
+      "RepE_dimerization": [],
+      "RepE_linker_monomer": [],
+      "RepE_dna_ntd_monomer": []
+    },
+    "limits": [
+      "Modeled loops/termini are hypotheses, not experimentally resolved coordinates",
+      "Passing this geometry screen still requires AMBER preparation/minimization and pocket inspection"
+    ],
+    "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+    "candidate_sha256": "d7082d67f950c15a1649a44cda037c77cff9ef69ccedee53a87b2c1276f0ff48",
+    "mutation_policy": "Preserve crystallographic R118P",
+    "equivalent_atom_name_permutations": [
+      {
+        "chain": "C",
+        "number": 23,
+        "residue": "ASP",
+        "swapped_atom_pairs": [
+          [
+            "OD1",
+            "OD2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 42,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 61,
+        "residue": "GLU",
+        "swapped_atom_pairs": [
+          [
+            "OE1",
+            "OE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 67,
+        "residue": "TYR",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 69,
+        "residue": "GLU",
+        "swapped_atom_pairs": [
+          [
+            "OE1",
+            "OE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 71,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 77,
+        "residue": "GLU",
+        "swapped_atom_pairs": [
+          [
+            "OE1",
+            "OE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 89,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 96,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 112,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 139,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 149,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 153,
+        "residue": "GLU",
+        "swapped_atom_pairs": [
+          [
+            "OE1",
+            "OE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 161,
+        "residue": "TYR",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 166,
+        "residue": "TYR",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 172,
+        "residue": "TYR",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 176,
+        "residue": "ASP",
+        "swapped_atom_pairs": [
+          [
+            "OD1",
+            "OD2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 198,
+        "residue": "TYR",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 204,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 208,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 226,
+        "residue": "TYR",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 240,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      },
+      {
+        "chain": "C",
+        "number": 242,
+        "residue": "PHE",
+        "swapped_atom_pairs": [
+          [
+            "CD1",
+            "CD2"
+          ],
+          [
+            "CE1",
+            "CE2"
+          ]
+        ],
+        "maximum_displacement_after_relabeling_angstrom": 0.0
+      }
+    ]
+  },
+  "next_step": "AMBER preparation/minimization and inspection of modeled residues near each pocket; no receptor has been activated"
+}

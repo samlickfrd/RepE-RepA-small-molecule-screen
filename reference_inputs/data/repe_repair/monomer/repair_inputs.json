@@ -1,0 +1,117 @@
+{
+  "form": "monomer",
+  "source": "data/1rep_protein_only.pdb",
+  "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+  "sequences": {
+    "C": "MAETAVINHKKRKNSPRIVQSNDLTEAAYSLSRDQKRMLYLFVDQIRKSDGTLQEHDGICEIHVAKYAEIFGLTSAEASKDIRQALKSFAGKEVVFYRPEEDAGDEKGYESFPWFIKPAHSPSRGLYSVHINPYLIPFFIGLQNRFTQFRLSETKEITNPYAMRLYESLCQYRKPDGSGIVSLKIDWIIERYQLPQSYQRMPDFRRRFLQVCVNEINSRTPMRLSYIEKKKGRQTTHIVFSFRDITSMTTG"
+  },
+  "chains": [
+    "C"
+  ],
+  "missing_residues": {
+    "C": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      247,
+      248,
+      249,
+      250,
+      251
+    ]
+  },
+  "loop_regions": [
+    [
+      "C",
+      1,
+      14
+    ],
+    [
+      "C",
+      50,
+      55
+    ],
+    [
+      "C",
+      98,
+      109
+    ],
+    [
+      "C",
+      247,
+      251
+    ]
+  ],
+  "additional_atoms_to_build": [],
+  "pocket_boxes": {
+    "RepE_dimerization": {
+      "center": [
+        8.76,
+        44.27,
+        60.33
+      ],
+      "size": [
+        20,
+        20,
+        20
+      ]
+    },
+    "RepE_linker_monomer": {
+      "center": [
+        21.958,
+        48.991,
+        30.443
+      ],
+      "size": [
+        20,
+        18,
+        20
+      ]
+    },
+    "RepE_dna_ntd_monomer": {
+      "center": [
+        -7.918,
+        46.173,
+        48.455
+      ],
+      "size": [
+        16.0,
+        16.0,
+        18.0
+      ]
+    }
+  },
+  "mutation_policy": "Preserve crystallographic R118P",
+  "fixed_atoms": "All experimentally/template-resolved heavy atoms; only absent residues/atoms may move",
+  "status": "inputs_prepared_not_modeled",
+  "approved_for_production_MD": false
+}

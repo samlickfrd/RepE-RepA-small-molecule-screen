@@ -1,0 +1,109 @@
+{
+  "scope": "Literature-guided marker and region exclusion; no RepA-DNA complex was used; this is not complete DNA-contact mapping.",
+  "L70_window_note": "64\u201376 is an analyst-selected window around L70, not an experimentally determined contact list or exact helix boundary.",
+  "reference_motif_sequence_210_214": "KRGRP",
+  "literature_motif_note": "The 2001 paper proposes KEGRP at 210\u2013214. Our study-parent sequence has KRGRP; use positional correspondence, not exact motif identity.",
+  "sources": {
+    "Fueki_Yamaguchi_2001": "https://www.jstage.jst.go.jp/article/biochemistry1922/130/3/130_3_399/_pdf",
+    "Datta_1999": "https://pmc.ncbi.nlm.nih.gov/articles/PMC15095/",
+    "Thompson_2018": "https://www.nature.com/articles/s41598-018-20016-w"
+  },
+  "candidates": {
+    "e83_adjacent_single": {
+      "receptor": "repa_single_chain_model_0.pdb",
+      "center": {
+        "x": -15.464,
+        "y": -4.115,
+        "z": 7.39
+      },
+      "box_size": {
+        "x": 16.0,
+        "y": 16.0,
+        "z": 16.0
+      },
+      "measurements": {
+        "L70": {
+          "minimum_heavy_atom_distance_to_box_A": 18.636,
+          "atoms_inside_box": 0
+        },
+        "L70_analysis_window_64_76": {
+          "minimum_heavy_atom_distance_to_box_A": 9.955,
+          "atoms_inside_box": 0
+        },
+        "proposed_DNA_motif_210_214": {
+          "minimum_heavy_atom_distance_to_box_A": 9.405,
+          "atoms_inside_box": 0
+        },
+        "DnaB_mutagenesis_124_125_128_129": {
+          "minimum_heavy_atom_distance_to_box_A": 3.577,
+          "atoms_inside_box": 0
+        }
+      },
+      "decision": "enabled_exploratory"
+    },
+    "e83_adjacent_two_chain": {
+      "receptor": "repa_two_chain_model_1.pdb",
+      "center": {
+        "x": -8.569,
+        "y": 0.978,
+        "z": 7.465
+      },
+      "box_size": {
+        "x": 16.0,
+        "y": 16.0,
+        "z": 16.0
+      },
+      "measurements": {
+        "L70": {
+          "minimum_heavy_atom_distance_to_box_A": 4.072,
+          "atoms_inside_box": 0
+        },
+        "L70_analysis_window_64_76": {
+          "minimum_heavy_atom_distance_to_box_A": 0.0,
+          "atoms_inside_box": 11
+        },
+        "proposed_DNA_motif_210_214": {
+          "minimum_heavy_atom_distance_to_box_A": 16.97,
+          "atoms_inside_box": 0
+        },
+        "DnaB_mutagenesis_124_125_128_129": {
+          "minimum_heavy_atom_distance_to_box_A": 6.159,
+          "atoms_inside_box": 0
+        }
+      },
+      "decision": "excluded_L70_window_box_overlap"
+    },
+    "r43_n99_e115_two_chain": {
+      "receptor": "repa_two_chain_model_1.pdb",
+      "center": {
+        "x": 3.415,
+        "y": -6.088,
+        "z": -5.884
+      },
+      "box_size": {
+        "x": 16.0,
+        "y": 16.0,
+        "z": 16.0
+      },
+      "measurements": {
+        "L70": {
+          "minimum_heavy_atom_distance_to_box_A": 9.517,
+          "atoms_inside_box": 0
+        },
+        "L70_analysis_window_64_76": {
+          "minimum_heavy_atom_distance_to_box_A": 5.168,
+          "atoms_inside_box": 0
+        },
+        "proposed_DNA_motif_210_214": {
+          "minimum_heavy_atom_distance_to_box_A": 31.585,
+          "atoms_inside_box": 0
+        },
+        "DnaB_mutagenesis_124_125_128_129": {
+          "minimum_heavy_atom_distance_to_box_A": 9.827,
+          "atoms_inside_box": 0
+        }
+      },
+      "decision": "enabled_exploratory"
+    }
+  }
+}

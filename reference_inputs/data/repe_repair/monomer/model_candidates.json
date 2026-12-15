@@ -1,0 +1,27 @@
+{
+  "candidates": [
+    {
+      "file": "completed.BL00010001.pdb",
+      "failure": null,
+      "DOPE_score": -1984.111572265625
+    },
+    {
+      "file": "completed.BL00020001.pdb",
+      "failure": null,
+      "DOPE_score": -1575.182373046875
+    },
+    {
+      "file": "completed.BL00030001.pdb",
+      "failure": null,
+      "DOPE_score": -2239.512451171875
+    }
+  ],
+  "seed": -1023,
+  "models": 1,
+  "loops_per_model": 3,
+  "refinement": "slow",
+  "source_sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+  "mutation_policy": "Preserve crystallographic R118P",
+  "status": "candidates_generated_require_geometry_and_AMBER_checks",
+  "approved_for_production_MD": false
+}

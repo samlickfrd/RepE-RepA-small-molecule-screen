@@ -1,0 +1,153 @@
+active_protein: RepE
+proteins:
+  RepE:
+    receptor_pdb: data/1rep_protein_only.pdb
+    sequence: MAETAVINHKKRKNSPRIVQSNDLTEAAYSLSRDQKRMLYLFVDQIRKSDGTLQEHDGICEIHVAKYAEIFGLTSAEASKDIRQALKSFAGKEVVFYRPEEDAGDEKGYESFPWFIKRAHSPSRGLYSVHINPYLIPFFIGLQNRFTQFRLSETKEITNPYAMRLYESLCQYRKPDGSGIVSLKIDWIIERYQLPQSYQRMPDFRRRFLQVCVNEINSRTPMRLSYIEKKKGRQTTHIVFSFRDITSMTTG
+    pockets:
+      dimerization:
+        center:
+          x: 8.76
+          y: 44.27
+          z: 60.33
+        box_size:
+          x: 20
+          y: 20
+          z: 20
+        receptor_state: monomer
+      test:
+        center:
+          x: 4.6
+          y: 4.6
+          z: 4.6
+        box_size:
+          x: 20.0
+          y: 20.0
+          z: 20.0
+        receptor_state: monomer
+      test2:
+        center:
+          x: 6.0
+          y: 6.0
+          z: 8.0
+        box_size:
+          x: 20.0
+          y: 20.0
+          z: 20.0
+        receptor_state: monomer
+      linker_dimer_B:
+        receptor_pdb: data/repe_repair/dimer/selected.pdb
+        description: Exploratory linker cavity near chain B residues 152-156; observed
+          conformation-dependent geometry; ligand effect untested. Missing crystal
+          heavy atoms completed with PDBFixer; resolved coordinates preserved.
+        center:
+          x: 49.602
+          y: -21.753
+          z: 64.06
+        box_size:
+          x: 20
+          y: 18
+          z: 16
+        receptor_state: dimer
+      linker_monomer:
+        receptor_pdb: data/1rep_protein_only.pdb
+        description: Exploratory monomer linker cleft near residues 146-153; poor
+          fpocket score; conformational switching role unconfirmed.
+        center:
+          x: 21.958
+          y: 48.991
+          z: 30.443
+        box_size:
+          x: 20
+          y: 18
+          z: 20
+        receptor_state: monomer
+      dna_ntd_monomer:
+        receptor_pdb: data/1rep_protein_only.pdb
+        receptor_state: monomer
+        center:
+          x: -7.918
+          y: 46.173
+          z: 48.455
+        box_size:
+          x: 16.0
+          y: 16.0
+          z: 18.0
+        description: Exploratory N-terminal iteron-DNA groove used by the RepE monomer,
+          targeting reduced replication initiation/PCN. fpocket 8, druggability 0;
+          DNA intentionally overlaps this box. R118P crystal receptor; native R118
+          used in Boltz. No inhibition or monomer selectivity established.
+        validation_status: exploratory_DNA_competition
+    receptor_states:
+      monomer:
+        receptor_pdb: data/1rep_protein_only.pdb
+      dimer:
+        receptor_pdb: data/2z9o_completed_sidechains.pdb
+    structure_provenance: data/2z9o_sidechain_completion.json
+  RepA:
+    receptor_pdb: data/repA_pSC101_boltz_single_model0.pdb
+    sequence: MSELVVFKANELAISRYDLTEHETKLILCCVALLNPTIENPTRKERTVSFTYNQYAQMMNISRENAYGVLAKATRELMTRTVEIRNPLVKGFEIFQWTNYAKFSSEKLELVFSEEILPYLFQLKKFIKYNLEHVKSFENKYSMRIYEWLLKELTQKKTHKANIEISLDEFKFMLMLENNYHEFKRLNQWVLKPISKDLNTYSNMKLVVDKRGRPTDTLIFQVELDRQMDLVTELENNQIKMNGDKIPTTITSDSYLHNGLRKTLHDALTAKIQLTSFEAKFLSDMQSKYDLNGSFSWLTQKQRTTLENILAKYGRI
+    pockets:
+      e83_single:
+        receptor_pdb: data/repA_pSC101_boltz_single_model0.pdb
+        center:
+          x: -15.464
+          y: -4.115
+          z: 7.39
+        box_size:
+          x: 16.0
+          y: 16.0
+          z: 16.0
+        description: Recurring monomer-model cleft near E83; interface-adjacent, mechanism
+          unvalidated. Exploratory Boltz model; literature-guided DNA marker exclusion
+          passed, full DNA-contact overlap and switching mechanism unvalidated.
+        validation_status: exploratory
+        receptor_state: monomer
+      r43_n99_e115_dimer:
+        receptor_pdb: data/repA_pSC101_boltz_dimer_model1_tail_rotamers.pdb
+        center:
+          x: 3.415
+          y: -6.088
+          z: -5.884
+        box_size:
+          x: 16.0
+          y: 16.0
+          z: 16.0
+        description: Exploratory R43/R46/N99/E115 interface cavity in intact two-chain
+          Boltz sample 1. K240 tail rotamers corrected for preparation; backbone and
+          pocket coordinates unchanged. Low fpocket druggability; literature-guided
+          DNA marker exclusion, full contact map and switching mechanism unvalidated.
+        validation_status: exploratory
+        receptor_state: dimer
+    sequence_fasta: data/repA_pSC101_reference.fasta
+    sequence_provenance: data/repA_pSC101_reference_provenance.json
+    structure_provenance: data/repA_pSC101_structure_provenance.json
+    receptor_states:
+      monomer:
+        receptor_pdb: data/repA_pSC101_boltz_single_model0.pdb
+      dimer:
+        receptor_pdb: data/repA_pSC101_boltz_dimer_model1_tail_rotamers.pdb
+compounds_csv: data/iccb_tiny_test.csv
+hit_calling:
+  n_sd: 1.0
+active_pocket: dimerization
+vina_exhaustiveness: 8
+vina_num_modes: 9
+filters:
+  enabled: false
+  max_mw: 350
+  max_logp: 5
+  max_hbd: 5
+  max_hba: 10
+boltz:
+  max_compounds: 10
+  diffusion_samples: 1
+active_receptor_state: monomer
+amber_rescore:
+  enabled: false
+  max_compounds: 10
+  settings_file: amber/config.yaml
+  pose_engine: vina
+docking_cascade:
+  enabled: true
+  top_percent: 10.0
+stop_after: gnina

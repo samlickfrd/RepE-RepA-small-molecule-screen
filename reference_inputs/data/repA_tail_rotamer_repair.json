@@ -1,0 +1,54 @@
+{
+  "source": "data/repA_pSC101_boltz_dimer_model1.pdb",
+  "method": "Choose Lys240 chi1\u2013chi4 rotamers from -60, 60, 180 degrees by minimum heavy-atom van der Waals overlap; all backbone and all other residues fixed. Not energy minimization.",
+  "changes": [
+    {
+      "residue": "A:240",
+      "moved_atoms": [
+        "CG",
+        "CD",
+        "CE",
+        "NZ"
+      ],
+      "chi_degrees": [
+        -60.0,
+        180.0,
+        -60.0,
+        180.0
+      ],
+      "minimum_distance_to_other_residue_atoms_A": 2.509685973848432,
+      "overlap_penalty": 0.026331796803030733,
+      "original_NZ_to_same_chain_W297_O_A": 0.735316928073566,
+      "new_NZ_to_same_chain_W297_O_A": 2.9454337933635832
+    },
+    {
+      "residue": "B:240",
+      "moved_atoms": [
+        "CG",
+        "CD",
+        "CE",
+        "NZ"
+      ],
+      "chi_degrees": [
+        -60.0,
+        180.0,
+        60.0,
+        180.0
+      ],
+      "minimum_distance_to_other_residue_atoms_A": 2.542926283699277,
+      "overlap_penalty": 0.016147729374476734,
+      "original_NZ_to_same_chain_W297_O_A": 0.966867132107949,
+      "new_NZ_to_same_chain_W297_O_A": 3.370774592979543
+    }
+  ],
+  "verified_changed_atoms": [
+    "A:240:CG",
+    "A:240:CD",
+    "A:240:CE",
+    "A:240:NZ",
+    "B:240:CG",
+    "B:240:CD",
+    "B:240:CE",
+    "B:240:NZ"
+  ]
+}

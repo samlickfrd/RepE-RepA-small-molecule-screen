@@ -1,0 +1,117 @@
+{
+  "status": "geometry_passed_pending_AMBER",
+  "approved_for_production_MD": false,
+  "source_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+  "modeled_residue_ranges": [
+    [
+      "A",
+      1,
+      20
+    ],
+    [
+      "A",
+      48,
+      56
+    ],
+    [
+      "B",
+      1,
+      19
+    ],
+    [
+      "B",
+      47,
+      56
+    ],
+    [
+      "B",
+      248,
+      251
+    ]
+  ],
+  "mutation_policy": "Preserve native R118 in both chains",
+  "geometry_passing_candidates": 1,
+  "candidates": [
+    {
+      "file": "refined.pdb",
+      "DOPE_score": -55407.96484375,
+      "candidate": "refined.pdb",
+      "reference": "template.pdb",
+      "status": "geometry_passed_pending_AMBER",
+      "approved_for_production_MD": false,
+      "core_maximum_displacement_angstrom": 0.0,
+      "new_heavy_atoms": 491,
+      "issues": [],
+      "inherited_geometry_warnings": [
+        {
+          "kind": "severe_nonbonded_contact",
+          "atoms": [
+            [
+              "B",
+              141,
+              "CA"
+            ],
+            [
+              "B",
+              144,
+              "ND2"
+            ]
+          ],
+          "distance_angstrom": 1.981782278657268
+        }
+      ],
+      "new_residues_inside_pocket_boxes": {
+        "RepE_linker_dimer_B": []
+      },
+      "limits": [
+        "Modeled loops/termini are hypotheses, not experimentally resolved coordinates",
+        "Passing this geometry screen still requires AMBER preparation/minimization and pocket inspection"
+      ],
+      "source_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+      "candidate_sha256": "48f0d7da09aa9e9e3b609fd05e9fdf65f13b16769467182b391a93645612e1b7",
+      "mutation_policy": "Preserve native R118 in both chains",
+      "equivalent_atom_name_permutations": []
+    }
+  ],
+  "selected": {
+    "file": "refined.pdb",
+    "DOPE_score": -55407.96484375,
+    "candidate": "selected.pdb",
+    "reference": "template.pdb",
+    "status": "geometry_passed_pending_AMBER",
+    "approved_for_production_MD": false,
+    "core_maximum_displacement_angstrom": 0.0,
+    "new_heavy_atoms": 491,
+    "issues": [],
+    "inherited_geometry_warnings": [
+      {
+        "kind": "severe_nonbonded_contact",
+        "atoms": [
+          [
+            "B",
+            141,
+            "CA"
+          ],
+          [
+            "B",
+            144,
+            "ND2"
+          ]
+        ],
+        "distance_angstrom": 1.981782278657268
+      }
+    ],
+    "new_residues_inside_pocket_boxes": {
+      "RepE_linker_dimer_B": []
+    },
+    "limits": [
+      "Modeled loops/termini are hypotheses, not experimentally resolved coordinates",
+      "Passing this geometry screen still requires AMBER preparation/minimization and pocket inspection"
+    ],
+    "source_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+    "candidate_sha256": "48f0d7da09aa9e9e3b609fd05e9fdf65f13b16769467182b391a93645612e1b7",
+    "mutation_policy": "Preserve native R118 in both chains",
+    "equivalent_atom_name_permutations": []
+  },
+  "next_step": "AMBER preparation/minimization and inspection of modeled residues near each pocket; no receptor has been activated"
+}

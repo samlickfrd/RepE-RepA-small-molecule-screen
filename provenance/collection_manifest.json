@@ -1,0 +1,749 @@
+{
+  "schema": 1,
+  "files": {
+    ".gitignore": {
+      "sha256": "664d1f7be8f43dacfd292ff85fd184ce9e79a04965e72cd462b6e838899bfdf8",
+      "bytes": 293
+    },
+    "01_pocket_selection/RepA/analyze_predictions.py": {
+      "sha256": "23fa4ffe44df0e946999e819de6e4eef4a96558d41f7896b05d65aef134b09e5",
+      "bytes": 8481
+    },
+    "01_pocket_selection/RepA/assessment/interface_consistency.json": {
+      "sha256": "be3c0a8917620238561737ef510ef735451f5a34a85b679b365c5114ea853ff4",
+      "bytes": 519
+    },
+    "01_pocket_selection/RepA/assessment/model_confidence.json": {
+      "sha256": "b8551315cb67bfd1ea4cd796fe90d440f8cc571c86c84716bd0a7d2b3f363558",
+      "bytes": 8375
+    },
+    "01_pocket_selection/RepA/assessment/pockets_refined.json": {
+      "sha256": "7bed910a9c52dc27466f1dbbb32c33089d02b9fdd3cc3b70b1669e573fb8fc1c",
+      "bytes": 309490
+    },
+    "01_pocket_selection/RepA/data/repA_pSC101_reference.fasta": {
+      "sha256": "3fef59a97dd611840f3c1efe5e1d5dcbcbc61b74efebfcdba705ee8cb4e8feea",
+      "bytes": 407
+    },
+    "01_pocket_selection/RepA/data/repA_pSC101_reference_provenance.json": {
+      "sha256": "563d74091599e6ae45facfd0b618687aa086ff9245cfe86b3e720a21c8e613bf",
+      "bytes": 901
+    },
+    "01_pocket_selection/RepA/data/repa_reference_msa.csv": {
+      "sha256": "776c18f6eda22fb9627905e745199ead7291876080179de911fdc5194dda1ca8",
+      "bytes": 554918
+    },
+    "01_pocket_selection/RepA/input_checksums.json": {
+      "sha256": "ee182d77f1f45f2883317e19c3658a0411082786c1f1ae371f43eb2ca27fba5d",
+      "bytes": 529
+    },
+    "01_pocket_selection/RepA/inputs/repa_single_chain.yaml": {
+      "sha256": "9b72372a19e315ff72c2dca99f35cfc622fdb82bc371ac6ed5687f882b740194",
+      "bytes": 411
+    },
+    "01_pocket_selection/RepA/inputs/repa_two_chain.yaml": {
+      "sha256": "de25026266f7b2f8986a2d74580689ae9b915414e0d6a724318f2caf2650ddb4",
+      "bytes": 425
+    },
+    "01_pocket_selection/RepA/pocket_review/provisional_pockets.yaml": {
+      "sha256": "9cee385c7a059668daf12b52bfd312c19617cd3a416e3f93712293713b279d30",
+      "bytes": 2899
+    },
+    "01_pocket_selection/RepA/preparation/repair_tail_rotamers.py": {
+      "sha256": "1bd90b5576ee235173443e27b1d9efae6f025fbd9a7d4de52a152386241db80c",
+      "bytes": 3834
+    },
+    "01_pocket_selection/RepA/refine_assessment.py": {
+      "sha256": "653e772a0556148525e8ce22fbe8aa74ab8843a8ec3fcd38d5915c8471af2072",
+      "bytes": 6868
+    },
+    "01_pocket_selection/RepA/run_repa_o2.sbatch": {
+      "sha256": "426d753a9003b1afa5658c7d8fefb6c5cee7b783b6f6b943dff8599fec7e0f38",
+      "bytes": 2403
+    },
+    "01_pocket_selection/RepA/verify_inputs.py": {
+      "sha256": "b36ba30cdce7f4b9ee941981d2350b7e4351d62dc805e5dcd5aeb99bd5d7185e",
+      "bytes": 1198
+    },
+    "01_pocket_selection/RepE/RESULTS.txt": {
+      "sha256": "454dc66a503e7d2edd72b6dae53d9e43ace09c544e3727aa92c4c7651dd0d874",
+      "bytes": 7323
+    },
+    "01_pocket_selection/RepE/results/chain_asymmetry.json": {
+      "sha256": "58e73c0334fe3ffe396678ee12977f00e5a01e05647f03f7b4796408f4410ec6",
+      "bytes": 297
+    },
+    "01_pocket_selection/RepE/results/monomer_linker_state_comparison.json": {
+      "sha256": "7c4dd180cddc6d8d56c3f1e35cef58dc6b6f4edeaa88ac6d5babca58f8b44e80",
+      "bytes": 1364
+    },
+    "01_pocket_selection/RepE/results/provenance.json": {
+      "sha256": "cc66d0ccba29ba82d1c1212a14ddcdc94e30677859450874dd72d1e2f6f09f4f",
+      "bytes": 1734
+    },
+    "01_pocket_selection/RepE/results/selected_pockets.json": {
+      "sha256": "3546994782a418be76e60fd98c3e05702a9f776d410cefda234b22232fc05319",
+      "bytes": 4913
+    },
+    "01_pocket_selection/RepE/results/software_versions.json": {
+      "sha256": "18c6e9e2313246bbb28e6e9dd4cc806da1c2159fa6492cb20730dd5d14fde3dc",
+      "bytes": 158
+    },
+    "01_pocket_selection/RepE/results/state_comparison.json": {
+      "sha256": "14c1a9d85d45ef6888140069d7723e5251353caf4209d9f9db1f946fba200115",
+      "bytes": 430
+    },
+    "01_pocket_selection/RepE/run_analysis.py": {
+      "sha256": "876aac2733403915cf0ee40d4a059d499c18bea6d0a378872d052f4ca42cac9d",
+      "bytes": 13078
+    },
+    "01_pocket_selection/RepE/summarize.py": {
+      "sha256": "9f15542850c3feb92c5fd1228322b172d9273db5366450217620cd3eae3b5738",
+      "bytes": 20052
+    },
+    "01_pocket_selection/RepE/view_pockets.py": {
+      "sha256": "975a64dc5e8c8d65703155a6a86e28c9a54060e77b8d5d63091a74ffa557c404",
+      "bytes": 2170
+    },
+    "01_pocket_selection/render_pockets.py": {
+      "sha256": "72e4713259f546416cb06ed1893eb56dca230a90ff8046c7f839d5b5aa403835",
+      "bytes": 3694
+    },
+    "02_native_docking/Snakefile": {
+      "sha256": "51c628a482e3a37558c6b2c7431933f751368855ef11fc3e9bffcaded6f42651",
+      "bytes": 14364
+    },
+    "02_native_docking/amber/Snakefile": {
+      "sha256": "b93acc39ed206dcf0d48c4dc1ca4a05dbc1d87466c306ddaf392b6d353be564f",
+      "bytes": 7442
+    },
+    "02_native_docking/amber/config.yaml": {
+      "sha256": "4d304b188b39f80ccd9a056b5a4310461d6e4b9246e58319831eb05b601d7d3a",
+      "bytes": 875
+    },
+    "02_native_docking/amber/environment.yaml": {
+      "sha256": "9f4596649f33e7627bdd7c92b61dd4877aec4be8cd117b2a4982dd4cf1a1c67f",
+      "bytes": 205
+    },
+    "02_native_docking/amber/inline_rescore.smk": {
+      "sha256": "4d6b774e4daafd4c7476fcd84fb66fed5b373432f2086e78f099bcb05912d5e6",
+      "bytes": 6943
+    },
+    "02_native_docking/amber/pilots/repe_repair_check_o2.sbatch": {
+      "sha256": "852a483a1a6071990b55806b49185e38bea54979ab2df7155c675eb1e4b11670",
+      "bytes": 979
+    },
+    "02_native_docking/amber/pilots/repe_stability_o2.sbatch": {
+      "sha256": "f9290979846b679553fafce74b1f1debc4fb29811820b539b3097b5130a7b8f8",
+      "bytes": 1139
+    },
+    "02_native_docking/checkpoint_workers/checkpoint_batches.py": {
+      "sha256": "a9470d1fe159c0f05cf80e24ef8a4d320bd30d1e9d3a79836087bc1a265e7c05",
+      "bytes": 13661
+    },
+    "02_native_docking/checkpoint_workers/dock.py": {
+      "sha256": "f84b2836f88377ab3f7c24454ae4c12ce6bb2209a7052733e252de74f5c40edd",
+      "bytes": 2332
+    },
+    "02_native_docking/checkpoint_workers/dock_gnina.py": {
+      "sha256": "28882fade1369cb47fc889770ac4f682d5b21907152e881059d6c06a302c9caa",
+      "bytes": 3120
+    },
+    "02_native_docking/run_variants/repa_md3_20261023/scripts/amber_cascade_o2.py": {
+      "sha256": "3cce5dd37888fd48ca7a28375849ae73c10fc9013d288cc2237c677bc41a4787",
+      "bytes": 14893
+    },
+    "02_native_docking/run_variants/repa_md3_20261023/scripts/screen_o2.py": {
+      "sha256": "652d6feb5ea255c21ce4ce12330ce395cad90cbce8c2de62090ed078a6aa2bf2",
+      "bytes": 26022
+    },
+    "02_native_docking/run_variants/repe_other_monomer_md3_20261024/scripts/amber_cascade_o2.py": {
+      "sha256": "af6d5953d135442f9edffc3cc2d7e85026cb4c61a79862099c959288109a4962",
+      "bytes": 15864
+    },
+    "02_native_docking/run_variants/repe_other_monomer_md3_20261024/scripts/repe_screen_review.py": {
+      "sha256": "057148f0b1bfe3852b2a1cadb12ff88d3db9f8280a569197203b7bd8acd10d08",
+      "bytes": 4822
+    },
+    "02_native_docking/run_variants/repe_other_monomer_md3_20261024/scripts/screen_o2.py": {
+      "sha256": "6b299382a908403becb899e2bd8f1d1513be0f64c9a7ec631be4dd1138b75384",
+      "bytes": 27401
+    },
+    "02_native_docking/run_variants/repe_r118_md3_20261024/amber/pilots/repe_stability_o2.sbatch": {
+      "sha256": "2657ebef52cc0ba826d05a542256ee9b48f9823ccfc5640d850e7d9ca3b9ed88",
+      "bytes": 1103
+    },
+    "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/amber_cascade_o2.py": {
+      "sha256": "af6d5953d135442f9edffc3cc2d7e85026cb4c61a79862099c959288109a4962",
+      "bytes": 15864
+    },
+    "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/check_repe_stability.py": {
+      "sha256": "61a2830afc4e150b1cb58bdc9048a506d77dd037760803744f84e2081a6b7fd0",
+      "bytes": 12040
+    },
+    "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/repe_screen_review.py": {
+      "sha256": "057148f0b1bfe3852b2a1cadb12ff88d3db9f8280a569197203b7bd8acd10d08",
+      "bytes": 4822
+    },
+    "02_native_docking/run_variants/repe_r118_md3_20261024/scripts/screen_o2.py": {
+      "sha256": "6b299382a908403becb899e2bd8f1d1513be0f64c9a7ec631be4dd1138b75384",
+      "bytes": 27401
+    },
+    "02_native_docking/scripts/aggregate_results.py": {
+      "sha256": "023179ce19b9ae7d5e943336fef9073a7bcb8b6a91bbdcf089351c6a3ab2d61e",
+      "bytes": 705
+    },
+    "02_native_docking/scripts/amber_cascade_o2.py": {
+      "sha256": "ed83ebe59c797fda1831744f8892e0f3638d5bc90037b2d0c14916fcd398a5af",
+      "bytes": 16040
+    },
+    "02_native_docking/scripts/amber_workflow.py": {
+      "sha256": "cdbe6a3fcd8c750e9fc2664abc6ed1fe5eacb5ef352be4493ac48ef44725e6d5",
+      "bytes": 30111
+    },
+    "02_native_docking/scripts/analyze_results.py": {
+      "sha256": "44732a4a444a2e3418b5830684052ba21bb1507f94eed115cb2ec5ac05f80f04",
+      "bytes": 1882
+    },
+    "02_native_docking/scripts/build_pocket_manifest.py": {
+      "sha256": "0588b9ba2c933b2a5a6428697cdd7b67d3c3029b399ad66d6fb565d7f86ee365",
+      "bytes": 1186
+    },
+    "02_native_docking/scripts/check_repe_amber.py": {
+      "sha256": "936fbdac78c1982ffa0b838830844c21be0256a164986512281f688ba6f1a590",
+      "bytes": 9304
+    },
+    "02_native_docking/scripts/check_repe_stability.py": {
+      "sha256": "a96ba711225ef7772f411e86b10f06562731b6620c6e42d36e2544f3b15ed0ff",
+      "bytes": 12180
+    },
+    "02_native_docking/scripts/dock.py": {
+      "sha256": "1e2d8d1e4c4807faae4f608299e74c10f538ec0309edb04bfd7575a159f88e60",
+      "bytes": 2212
+    },
+    "02_native_docking/scripts/dock_gnina.py": {
+      "sha256": "476fd3b9eb089c324fa412ca4405c19f8f8bf6bff9016ed44acddd880d61f620",
+      "bytes": 2988
+    },
+    "02_native_docking/scripts/make_histogram.py": {
+      "sha256": "c418f1f74e690f5eedef6d071f510522732f3d100825906f036429f8f94c3659",
+      "bytes": 1996
+    },
+    "02_native_docking/scripts/model_repe_loops.py": {
+      "sha256": "43af48a118d07400cf95c90a7c98befcd77f2c9a5f7df189d1d89433c3e585ea",
+      "bytes": 3617
+    },
+    "02_native_docking/scripts/prepare_gnina_ligand.py": {
+      "sha256": "3d57eabc2a14c931e8b37634c3b5e04b527a75d7a9b24972d907ef4e731b35ed",
+      "bytes": 3284
+    },
+    "02_native_docking/scripts/prepare_ligand.py": {
+      "sha256": "c0b43021884f50b08b58b157fb8f631dc0b8168969d05b8a025418307e9fefde",
+      "bytes": 2967
+    },
+    "02_native_docking/scripts/prepare_receptor.py": {
+      "sha256": "3f9cee2a506a9f895fbbf2ae1b14435e973225d5e0e8212d02eaefbc4caf8a73",
+      "bytes": 1216
+    },
+    "02_native_docking/scripts/prepare_repe_backbone.py": {
+      "sha256": "0bf2ff4b56f1ba9bc4731e951e48f2e4b65cf0adf181fdf571489aece93e6418",
+      "bytes": 4567
+    },
+    "02_native_docking/scripts/prepare_screen_library.py": {
+      "sha256": "bba7f7b8bb2518cd7a04f085908a8ba23a303da80383b6aa7aa396073489b3a3",
+      "bytes": 4343
+    },
+    "02_native_docking/scripts/refine_repe_dimer.py": {
+      "sha256": "6857842aaa4e735186a5356a426d8d01260df30b69e8a669ff53245ecb7955cc",
+      "bytes": 5102
+    },
+    "02_native_docking/scripts/repair_repe_dimer.py": {
+      "sha256": "e4d8a2f09166a0520c13921fed3a7d664b226646b727102b62d6dbe6cce2db3c",
+      "bytes": 2470
+    },
+    "02_native_docking/scripts/repe_screen_review.py": {
+      "sha256": "c2bb9409f887e77ce8daef7a925dd5d3c0713fe0f9ee42d6fcadbd821a27d3e8",
+      "bytes": 5156
+    },
+    "02_native_docking/scripts/repe_structure.py": {
+      "sha256": "d7d9944cb6c9d35c2cd16e4b0506a58fd53c273a95858a7cec64f594010dfcca",
+      "bytes": 11698
+    },
+    "02_native_docking/scripts/run_amber_ensemble.py": {
+      "sha256": "81c72e33a7091eb2abae7066282321cf7aad9967b7729854e6ac934adc3404d4",
+      "bytes": 13989
+    },
+    "02_native_docking/scripts/screen_cascade.py": {
+      "sha256": "506bf76cbbfc8f7e8d7261e54003a7f0a19baab7e9a598204707af8b5b1b8b72",
+      "bytes": 3584
+    },
+    "02_native_docking/scripts/screen_config.py": {
+      "sha256": "0e855832a0838e9ffa7eebc1175d190780cef30b422a1e68bf7a6bffc909a444",
+      "bytes": 6875
+    },
+    "02_native_docking/scripts/screen_o2.py": {
+      "sha256": "b1658705c126669e1fc989c49ad258127f5df511e7b4bc1b6936992d0fa8935a",
+      "bytes": 27399
+    },
+    "02_native_docking/scripts/screen_o2.sbatch": {
+      "sha256": "ca458faec5142f8fcf4f73c6ad0ba5252ded9e10f5950335779e99b385ee93cc",
+      "bytes": 1352
+    },
+    "02_native_docking/scripts/screen_resources.py": {
+      "sha256": "b72210d6b364ff3800a88bd8d5ee3ecfcbc76782e065cb038ecba7c44fcb6695",
+      "bytes": 1254
+    },
+    "02_native_docking/scripts/sdf_to_csv.py": {
+      "sha256": "a75a7257b37d6bdabafea33f541d0b5e1d16cdf0de68ac1207914a7ccf2a6642",
+      "bytes": 1126
+    },
+    "02_native_docking/scripts/setup_amber_pilot.py": {
+      "sha256": "e015390098e2692d75384dc495b1bc9380f296d4eb611035a43ad1bf065bc84f",
+      "bytes": 4920
+    },
+    "02_native_docking/scripts/validate_repe_backbone.py": {
+      "sha256": "b599b9324b7c3bc111efb66732b813680d4209460928db45caa4980aa68c47fe",
+      "bytes": 3628
+    },
+    "03_run_composition/RepA_dimer_final_report/finalize.py": {
+      "sha256": "b8247980b3e2f43f7c664e21bdfc6a5c20c04feb50bbdfeb1d8860f34ab4774b",
+      "bytes": 12014
+    },
+    "03_run_composition/RepA_dimer_vina_cutoff/close_dimer.py": {
+      "sha256": "e3266c0a6a0e70b5fa1a4155e0622feaa7b82cf0225f5ece9d84079ab48c6905",
+      "bytes": 35952
+    },
+    "03_run_composition/RepE_reviewed_DNA_skip/skip_batch.py": {
+      "sha256": "293a98ac6b0b42752c6f194ad75c8d29032359a790f50b05027cc3595eeeb0c7",
+      "bytes": 23125
+    },
+    "03_run_composition/RepE_reviewed_GNINA_cutoff/cutoff.py": {
+      "sha256": "65d8d9e14be880298d49efe8c0f788ef0c286c21652bcf0faccd607b7696d69c",
+      "bytes": 17269
+    },
+    "03_run_composition/RepE_vina_extension/audit_repe_tail.py": {
+      "sha256": "d21ce392416c4432079506fa765d63ebac8fd4cd1746f75787356cd4d9bc4db0",
+      "bytes": 17761
+    },
+    "03_run_composition/RepE_vina_extension/extend_tails.py": {
+      "sha256": "56b64c3ce3ec980b71951dc012b0981b01bea3d88e7018c20d180794bbde423e",
+      "bytes": 25453
+    },
+    "03_run_composition/RepE_vina_tail_composition/audit_repe_tail.py": {
+      "sha256": "0ac2424ff9cd38e39078bb646c3a9bc1d1dfd42eea0037238dd8fed024a4ba55",
+      "bytes": 15946
+    },
+    "03_run_composition/RepE_vina_tail_composition/resume_tails.py": {
+      "sha256": "864b4f84bcb640a00f100a56551c00be4fc5ef49d6ae0cb1cd0fa242e3bbf4f5",
+      "bytes": 27502
+    },
+    "03_run_composition/global_policy/apply_exclusion.py": {
+      "sha256": "bc7130cb071f16e9da1ec125cc607ac6e33542eb63821c3d56131140c99369e9",
+      "bytes": 33843
+    },
+    "03_run_composition/global_policy/early_gnina.py": {
+      "sha256": "e352bd59d68ae4ded2d09ed585bffe0d18bd7a1db431befbcbb19495ab221ac4",
+      "bytes": 49233
+    },
+    "03_run_composition/global_policy/local_temp.py": {
+      "sha256": "f503b9f62a27019a7a9ef215c41c3a22c4484d92f8a8afffdaa1b76f1551e5ef",
+      "bytes": 2041
+    },
+    "04_boltz/affinity_completion/README.txt": {
+      "sha256": "8594f7a31bf470ced5bd846786b41511029741f059dcff588e510e460acf71ac",
+      "bytes": 2936
+    },
+    "04_boltz/affinity_completion/fixtures/raw/predictions/my_test/confidence_my_test_model_0.json": {
+      "sha256": "ead004f5b915d2473bab6ca1fe3c88f5a06acc884a2f3f8be436be4a70d669a4",
+      "bytes": 653
+    },
+    "04_boltz/affinity_completion/fixtures/raw/predictions/my_test/my_test_model_0.pdb": {
+      "sha256": "62da741d980a969fcf097537013af92cba02ff7b384561e8494d153134b0d3a1",
+      "bytes": 170424
+    },
+    "04_boltz/affinity_completion/fixtures/raw/predictions/my_test/pre_affinity_my_test.npz": {
+      "sha256": "06af5b59504b00e0ff0d3f331ef9b71d1dd9c3d3da0e746e9e216fad09e6b7c5",
+      "bytes": 56132
+    },
+    "04_boltz/affinity_completion/fixtures/raw/processed/constraints/my_test.npz": {
+      "sha256": "cf332520f17ca5ee27ea35272b123d852db742f3fd0e4d2adbf816370cadd1cc",
+      "bytes": 2049
+    },
+    "04_boltz/affinity_completion/fixtures/raw/processed/mols/my_test.pkl": {
+      "sha256": "e3e554ccdaabfc2dd2418caa56d8f69c62b096aecdb85300ee0993601ffcf316",
+      "bytes": 990
+    },
+    "04_boltz/affinity_completion/fixtures/raw/processed/msa/my_test_0.npz": {
+      "sha256": "37e640afa60b199e39640a72477f328f16f2f108374ac9df362e131048be902d",
+      "bytes": 122585
+    },
+    "04_boltz/affinity_completion/fixtures/raw/processed/records/my_test.json": {
+      "sha256": "b37fea9e12082184b6f072535b57724456ca11ec4f5c66cbbe193e232eba48c7",
+      "bytes": 652
+    },
+    "04_boltz/affinity_completion/fixtures/raw/processed/structures/my_test.npz": {
+      "sha256": "5dae463442161cec92cce2fe0ea75127f9bdd60478be2b4f99251403a2b558c0",
+      "bytes": 6480
+    },
+    "04_boltz/affinity_completion/manifest.json": {
+      "sha256": "5545ae6f9c98b88d9cc2b795e84528ba74152080b03976450bb997c865c66260",
+      "bytes": 1909
+    },
+    "04_boltz/affinity_completion/raw_outputs.py": {
+      "sha256": "58ca952cf84ba740c6fe5c154a7a360d5d666094d500d5e3f472cfa97fce7f39",
+      "bytes": 5871
+    },
+    "04_boltz/affinity_completion/recover.py": {
+      "sha256": "bdf6d4c34d570a731f6f50f6ba3c53d70e117d38f81dbfe63314fa2194e5cf15",
+      "bytes": 16121
+    },
+    "04_boltz/affinity_completion/reference.json": {
+      "sha256": "31554cd1e0790680e7d5aca9c77872c0984de28a657aec942bdca23ee397f089",
+      "bytes": 266
+    },
+    "04_boltz/affinity_completion/test_recovery.py": {
+      "sha256": "26a65c0dfa2fa1703fa0adbad0996799cec12b0272865e87af9a56918ec0a076",
+      "bytes": 8295
+    },
+    "04_boltz/affinity_completion/worker.sh": {
+      "sha256": "3634c7602772132af45043427d0be0c6d5d88070b94c6d6da0e5f1d70737e67f",
+      "bytes": 441
+    },
+    "04_boltz/production/README.txt": {
+      "sha256": "8a96f2b3cb79b3da24605a2351ab3043074c50bd698633652ade60ce58ec25f3",
+      "bytes": 3047
+    },
+    "04_boltz/production/boltz_inputs.py": {
+      "sha256": "421138ce481a31526c07ae12f859946ad6f3cf557b11249f3d5f02079376bee9",
+      "bytes": 5180
+    },
+    "04_boltz/production/boltz_outputs.py": {
+      "sha256": "877dee27b745b1c775800ee03aa747c409986831198ba13ebe3bcccaf83efc09",
+      "bytes": 8248
+    },
+    "04_boltz/production/boltz_stage.py": {
+      "sha256": "1920b9032b8211079ed0952fdfae27766cc6ce85a58d83b3148b118b4445be52",
+      "bytes": 32023
+    },
+    "04_boltz/production/ccd_inputs.py": {
+      "sha256": "159ee08e3ac6b3758e791969eff23dee5fe85a75ad257b8d00c7e521f3e7b52a",
+      "bytes": 7258
+    },
+    "04_boltz/production/cohorts.py": {
+      "sha256": "2e791952b464623654eaea4b9ae72db642d58204821e4c1f18b6285e64c53112",
+      "bytes": 10440
+    },
+    "04_boltz/production/fixtures/dimer/record.json": {
+      "sha256": "9ce2f97049f941d1b9ba27d0928cd71d6500ef5ef84adbaf311f2bab2d8b05ae",
+      "bytes": 3792
+    },
+    "04_boltz/production/fixtures/dimer/sample_0.pdb": {
+      "sha256": "13cd9a41821407762857cafd6f5787d66634482201deaa1ab9b25ba41a7befd3",
+      "bytes": 433025
+    },
+    "04_boltz/production/fixtures/dimer/sample_1.pdb": {
+      "sha256": "4a37c302d85756a4ffdbe73f443af1481373d04078a7d80ab90f158676fcca48",
+      "bytes": 433025
+    },
+    "04_boltz/production/fixtures/dimer/sample_2.pdb": {
+      "sha256": "6fb521068f6404b67e5795e08097a4591d729f5e4d29aba6ed94580bf7a41f46",
+      "bytes": 433025
+    },
+    "04_boltz/production/fixtures/monomer/record.json": {
+      "sha256": "97a8d1a128dab119ffbdbf6162073ba4114342f37c95388007069713f979d042",
+      "bytes": 3012
+    },
+    "04_boltz/production/fixtures/monomer/sample_0.pdb": {
+      "sha256": "fcfc8f7c7eed475dc865192b3745288ad6a7e84a5c2b79b3c49a1512f3ea25fc",
+      "bytes": 218294
+    },
+    "04_boltz/production/fixtures/monomer/sample_1.pdb": {
+      "sha256": "dd0ab7e367fe35852ead3e2d18c18464041fde974205cc5db1304305f7a37dc8",
+      "bytes": 218294
+    },
+    "04_boltz/production/fixtures/monomer/sample_2.pdb": {
+      "sha256": "0e400d209e6bffa4aef79adc7cf435134a53d186ab8625186a6d0f2eae3ae0c6",
+      "bytes": 218294
+    },
+    "04_boltz/production/fixtures/silicon_input.json": {
+      "sha256": "45da2755bbe70f0a9e4f7a05ff842c13653682ce815e4f44453b1685a6beef48",
+      "bytes": 428
+    },
+    "04_boltz/production/manifest.json": {
+      "sha256": "4e0eb0edb1c45d34dc348e6ece4f07c457ebebced1a676dcb398961bfe302e98",
+      "bytes": 2804
+    },
+    "04_boltz/production/native_population.py": {
+      "sha256": "94779c41c7917b537a51149b23d72b6edbc7f682041d178a6cbe196041e3da1e",
+      "bytes": 3512
+    },
+    "04_boltz/production/parser_preflight.py": {
+      "sha256": "522b6119143e691cee12a03bef2ecb9bc29f9117be7d6f8452df66cfd88ee08d",
+      "bytes": 3816
+    },
+    "04_boltz/production/pilot_reference.json": {
+      "sha256": "f732ff60163be87f11c363a7faeff97fd4ddb5df9138c4492889b3c003c87e21",
+      "bytes": 2597
+    },
+    "04_boltz/production/reference.json": {
+      "sha256": "91384f34b7da06cb5e7c9f1fae88412d6dc205938da46546268db006585e4bff",
+      "bytes": 4853
+    },
+    "04_boltz/production/repair_reference.json": {
+      "sha256": "f2f359df808c0e1b59711f7c8f6fbe7975338f66bde9933d7146e4ed784aa19a",
+      "bytes": 269
+    },
+    "04_boltz/production/selection.py": {
+      "sha256": "4ed5f26c2e9bec5f4ef4d5035fff117209e4b273065e9f72ade37a732bf7a170",
+      "bytes": 3249
+    },
+    "04_boltz/production/test_boltz.py": {
+      "sha256": "b9b00078f44e8635ffeb710c4bf7818cd897ff88f11dd31b64cffb2ccb3a94e2",
+      "bytes": 7855
+    },
+    "04_boltz/production/test_ccd.py": {
+      "sha256": "213230513f311b7878857eeda70a14f7a905d0cac22445fc5f7ec886d39f571b",
+      "bytes": 3777
+    },
+    "04_boltz/production/test_cohorts.py": {
+      "sha256": "9cb6f68e15161c32a898cc960063abeb6def07258bddec55b8b950b720a2557d",
+      "bytes": 2540
+    },
+    "04_boltz/production/test_selection.py": {
+      "sha256": "c43656e8263403f8447b230281317e6a5e4af8831e23dff9cf614de385a77755",
+      "bytes": 2287
+    },
+    "04_boltz/production/worker.sh": {
+      "sha256": "d9a810c305fd49684c6c8c9b00cbe9337c13a7d6d2cd9915a46544c040dea283",
+      "bytes": 637
+    },
+    "04_boltz/reused_pilot/pilot.py": {
+      "sha256": "c1f7c5dfabfdc47b76dc27bb2099ce2337f6d30b6ac76e4914ee8b57a65acf73",
+      "bytes": 29151
+    },
+    "04_boltz/reused_pilot/pose_geometry.py": {
+      "sha256": "d01fc77a6847a17eeeabce4bbf2606207a3c3c400672d0d670096da0a82d9b1a",
+      "bytes": 4182
+    },
+    "04_boltz/reused_pilot/select_candidates.py": {
+      "sha256": "68fcc9abebd48ba4bbf881334d8a98b22c6415f1709fd512b27344e3c41411a5",
+      "bytes": 3907
+    },
+    "05_final_amber/README.md": {
+      "sha256": "077f2824cdde0f8e009cfd0c493464f9526c381753bf8de3ad63f64f79c4b926",
+      "bytes": 1068
+    },
+    "06_analysis/E83/build_review.py": {
+      "sha256": "b195cae0944f3d2098e3afa451b7ab6f9bab74c58005c6734e05cb0e50ad7159",
+      "bytes": 31377
+    },
+    "06_analysis/E83/plain_histograms.py": {
+      "sha256": "17a8429986c66eb6e2e15809f64d3a2a254dd1b7be3e60c0a5c5ec780312108b",
+      "bytes": 5911
+    },
+    "06_analysis/E83/vina_plot.py": {
+      "sha256": "2ef12033dadcb28137c16202cd273901620615d00261f289e3903471bf3f37a2",
+      "bytes": 5650
+    },
+    "06_analysis/RepA_dimer/build_review.py": {
+      "sha256": "d009203a62432fa2c76ef5b582ea044d9ae03cd7c0c0fd4e7cace20217a70234",
+      "bytes": 20770
+    },
+    "06_analysis/RepA_dimer/finish_review.py": {
+      "sha256": "c04bbae6949444ba4e84de4ef29dfaa57218e658cd0467a2dfbf3151401f2117",
+      "bytes": 3635
+    },
+    "06_analysis/pipeline_figure/build_figure.py": {
+      "sha256": "edbe2cc71094d8745069dfc9c51576157b876b41c052dea7f3898e5027668808",
+      "bytes": 3478
+    },
+    "README.md": {
+      "sha256": "f5754181c4ce1c1c5b1ccbf2b51a726cd1e81fde02e2f3a0e58aff94d5dd6fce",
+      "bytes": 3992
+    },
+    "config/pockets.json": {
+      "sha256": "c6c0bf64fb7928fc471b7283ea90cfb0e8fba2f8d3400be03b8810187a467a18",
+      "bytes": 3260
+    },
+    "docs/CODE_MAP.md": {
+      "sha256": "4ee53ad2fd588c298306deeb7f40fd1005cfaf3d538341dd86de8f930e828bd8",
+      "bytes": 4953
+    },
+    "docs/COLLECTION_SCOPE.md": {
+      "sha256": "13eedc0f18fd6db3f624657fb14f80a60e68638ee90e3636d047e2bd8b1fd0b2",
+      "bytes": 3117
+    },
+    "docs/EXECUTION.md": {
+      "sha256": "da08030f2fcbca960787ef0b4a9a19c0246e4ea049309fc690232af4f4fac428",
+      "bytes": 4455
+    },
+    "docs/METHODS.md": {
+      "sha256": "ecf3a4ab7c5ba67a343f4cda57eadc84d158f7f7d31ca75a1871ff7127d5946a",
+      "bytes": 8651
+    },
+    "docs/figures/screening_pipeline_simple.svg": {
+      "sha256": "dcd93353bc649f39e1b40e94eca5f6fa7c26b9824e83e1cbf5545cb22e720e10",
+      "bytes": 13510
+    },
+    "provenance/collection_checks.json": {
+      "sha256": "2dcaabc648350dcce8df5acbd7204b5ee5b5298148e38ddbd6e570c921184fdb",
+      "bytes": 765
+    },
+    "provenance/frozen_configs/repa_md3_20261023/config.yaml": {
+      "sha256": "6349697e9caf2bed486bf79a3ae13299b0b0b3139222bfcc477c1484169c52bc",
+      "bytes": 5147
+    },
+    "provenance/frozen_configs/repe_dimer_linker_md3_20261025/config.yaml": {
+      "sha256": "17a9eba8563fef54646c70f3978d4c905c4c2c3879cd470ac3d1973fc7c054a8",
+      "bytes": 5148
+    },
+    "provenance/frozen_configs/repe_other_monomer_md3_20261024/config.yaml": {
+      "sha256": "a3cf10b9a23aa47255ed14d1b27d3a13f080d0741de3295d159d2576e9e7abbd",
+      "bytes": 5169
+    },
+    "provenance/frozen_configs/repe_r118_md3_20261024/config.yaml": {
+      "sha256": "6c5af9aa907f89365aee33ab9c205e41720aa3e8feb47b1a0dd604c57c67df4d",
+      "bytes": 5207
+    },
+    "provenance/native_snapshot_index.json": {
+      "sha256": "bad7c905c616dad0d9f6cf050e1b9575f21441ccd3bc44dce40fe97712ac024b",
+      "bytes": 32788
+    },
+    "provenance/native_source_identity.json": {
+      "sha256": "45dfdddfa329b7464a65415a9789838ecc5a72ae1c8203b5152a7b91e6b882b3",
+      "bytes": 338
+    },
+    "provenance/source_files.json": {
+      "sha256": "51045a2fc8a36ea5fd9711b4568ec3ea3e5ca964f3883656cd18fbb3e6cbea1e",
+      "bytes": 64446
+    },
+    "reference_inputs/PyMol/RepE_dimer.cif": {
+      "sha256": "21eb1e52ea65b416b53bf8664d66358e050c290f771a21162df47d18562a46da",
+      "bytes": 569158
+    },
+    "reference_inputs/PyMol/RepE_monomer.cif": {
+      "sha256": "11c2ceefdca82572a3df10bc58efe1c123a36c7245708595282707e7282fdb66",
+      "bytes": 346425
+    },
+    "reference_inputs/README.md": {
+      "sha256": "2bf3108aae186507e2ca8d7897c8bcc84fbd058e96af0d76dab69d21a9e23ee8",
+      "bytes": 1311
+    },
+    "reference_inputs/data/1rep_protein_only.pdb": {
+      "sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+      "bytes": 144262
+    },
+    "reference_inputs/data/2z9o_completed_sidechains.pdb": {
+      "sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+      "bytes": 295676
+    },
+    "reference_inputs/data/2z9o_protein_only.pdb": {
+      "sha256": "cdf9bc67c54c40f861e2bad614fdc651c41eadc65247a9638bf0e1ea77b372f2",
+      "bytes": 290070
+    },
+    "reference_inputs/data/2z9o_sidechain_completion.json": {
+      "sha256": "f88ec78c44ce7e73ec8be78bf142da98266e36f824dce6ce42689a24fadde82f",
+      "bytes": 12150
+    },
+    "reference_inputs/data/addgene-plasmid-35276-sequence-42943.gbk": {
+      "sha256": "2aca4675d015f36d9f455c87b8a7691ba01fdf5ad9c50271037de8c9b2149eed",
+      "bytes": 11839
+    },
+    "reference_inputs/data/repA_DNA_overlap_assessment.json": {
+      "sha256": "befdfe53e0e1406c49fe8130730862f30efb0e8a35c8f2ab3ab0951c684f2b37",
+      "bytes": 3427
+    },
+    "reference_inputs/data/repA_DNA_overlap_assessment.txt": {
+      "sha256": "732e48a61916bcfc7c0fe9eafc93778adda36b7d4df2ba2db849fc5d759c8d5f",
+      "bytes": 3555
+    },
+    "reference_inputs/data/repA_pSC101_boltz_dimer_model1.pdb": {
+      "sha256": "93bb8cdc0d624ecaec06c85f29b9aed2fcebf4556a0ea2bfd22930c272c02926",
+      "bytes": 425907
+    },
+    "reference_inputs/data/repA_pSC101_boltz_dimer_model1_tail_rotamers.pdb": {
+      "sha256": "f3db13fef4a8812d32912d5eac79832e2e5f7f0e8d375d1e686754fb105ca39c",
+      "bytes": 425907
+    },
+    "reference_inputs/data/repA_pSC101_boltz_single_model0.pdb": {
+      "sha256": "48062f6b6a8025f2847ed3cac543cbdb3c4648d4e2b7cd92527776796839bb58",
+      "bytes": 212957
+    },
+    "reference_inputs/data/repA_pSC101_reference.fasta": {
+      "sha256": "3fef59a97dd611840f3c1efe5e1d5dcbcbc61b74efebfcdba705ee8cb4e8feea",
+      "bytes": 407
+    },
+    "reference_inputs/data/repA_pSC101_reference_provenance.json": {
+      "sha256": "563d74091599e6ae45facfd0b618687aa086ff9245cfe86b3e720a21c8e613bf",
+      "bytes": 901
+    },
+    "reference_inputs/data/repA_pSC101_structure_provenance.json": {
+      "sha256": "39cf3fc2be072417f7bfebb297fac5d21c06adf57156775ded280f5f6bfec2bd",
+      "bytes": 1588
+    },
+    "reference_inputs/data/repA_tail_rotamer_repair.json": {
+      "sha256": "7a85130dc4269c201e8391ccd1b67f7373a5e7d0f6832ba78b5ff73d33ce8e4b",
+      "bytes": 1339
+    },
+    "reference_inputs/data/repe_dna_ntd_pocket.json": {
+      "sha256": "ae255f61daf1476038e9e35ec97d68133e434ebba245e17261ac27abedf5c305",
+      "bytes": 3562
+    },
+    "reference_inputs/data/repe_ntd_dna_alpha_spheres.pqr": {
+      "sha256": "27d68704e8c8ffa376188cd393d663a93bd1a266b5aa52adde1f078330904f1b",
+      "bytes": 3604
+    },
+    "reference_inputs/data/repe_repair/dimer/candidate_validation.json": {
+      "sha256": "42b45cc23c352d4c570d7d6d1b362f68183f0684f714c7480351bb79380532d4",
+      "bytes": 3233
+    },
+    "reference_inputs/data/repe_repair/dimer/combination_provenance.json": {
+      "sha256": "f034f35c0488b61b56030524dff1efca7c489efbfe44c5c066101a30cccdb44e",
+      "bytes": 663
+    },
+    "reference_inputs/data/repe_repair/dimer/model_candidates.json": {
+      "sha256": "c8023ce66c9801189078531dd0eb327dea8d478393330cc7603e82493a11f06b",
+      "bytes": 1016
+    },
+    "reference_inputs/data/repe_repair/dimer/repair_inputs.json": {
+      "sha256": "6b6e19a9d2c3dc1aa35f4fac3cd4f4438d2f3b72e99e77656286956cdb1425c9",
+      "bytes": 2127
+    },
+    "reference_inputs/data/repe_repair/dimer/selected.pdb": {
+      "sha256": "48f0d7da09aa9e9e3b609fd05e9fdf65f13b16769467182b391a93645612e1b7",
+      "bytes": 327072
+    },
+    "reference_inputs/data/repe_repair/dimer/template.pdb": {
+      "sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+      "bytes": 295676
+    },
+    "reference_inputs/data/repe_repair/monomer/candidate_validation.json": {
+      "sha256": "21747fc3de18828da0c1ef5924e55259528f6ac2e088532ca71ef779a53ca932",
+      "bytes": 35490
+    },
+    "reference_inputs/data/repe_repair/monomer/model_candidates.json": {
+      "sha256": "a796a48f3d24dbf5839ed022193cb9b0878c890a8ede25516bdafb36c12d15d9",
+      "bytes": 708
+    },
+    "reference_inputs/data/repe_repair/monomer/repair_inputs.json": {
+      "sha256": "88e5620e644198c63844fb7be6de8fe41c012125f46e34214222df40771cadce",
+      "bytes": 1895
+    },
+    "reference_inputs/data/repe_repair/monomer/selected.pdb": {
+      "sha256": "d7082d67f950c15a1649a44cda037c77cff9ef69ccedee53a87b2c1276f0ff48",
+      "bytes": 163222
+    },
+    "reference_inputs/data/repe_repair/monomer/template.pdb": {
+      "sha256": "2f9234713360f88945f83708c59aede2a6105073962fee44f318553b04e8b2b3",
+      "bytes": 144262
+    },
+    "tools/select_boltz_cohort.py": {
+      "sha256": "fa14a33ffe3c364c26044de7bd9fe360924549a937ecfcb736b6413a3c3a3aa3",
+      "bytes": 2189
+    },
+    "tools/verify_collection.py": {
+      "sha256": "6c9ace4149320c51a4738a5cde7f0f062cb270ee26e2bbd0b9e692012d8af19a",
+      "bytes": 1148
+    }
+  }
+}

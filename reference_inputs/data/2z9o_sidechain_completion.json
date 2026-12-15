@@ -1,0 +1,713 @@
+{
+  "source": "data/2z9o_protein_only.pdb",
+  "source_sha256": "cdf9bc67c54c40f861e2bad614fdc651c41eadc65247a9638bf0e1ea77b372f2",
+  "output": "data/2z9o_completed_sidechains.pdb",
+  "output_sha256": "68bbb87437270d2f14b720f3f5252caca0182d6f613631fce61963c37b7b1c2d",
+  "method": "PDBFixer addMissingAtoms(seed=20261019), CPU platform. Missing heavy atoms completed; no hydrogens, terminal OXT caps or missing residues/loops added. Original resolved atom positions preserved.",
+  "original_heavy_atoms": 3579,
+  "completed_heavy_atoms": 3649,
+  "maximum_original_atom_displacement_A": 0.0,
+  "added_atoms": [
+    {
+      "chain": "A",
+      "residue": "105",
+      "atom": "CG",
+      "position_A": [
+        46.946000000000005,
+        -24.186,
+        34.087
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "105",
+      "atom": "OD1",
+      "position_A": [
+        47.709,
+        -24.497,
+        33.188
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "105",
+      "atom": "OD2",
+      "position_A": [
+        45.95300000000001,
+        -24.988,
+        34.066
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "124",
+      "atom": "CD",
+      "position_A": [
+        64.335,
+        17.101,
+        64.073
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "124",
+      "atom": "CG",
+      "position_A": [
+        63.247,
+        17.868,
+        64.692
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "124",
+      "atom": "CZ",
+      "position_A": [
+        66.32400000000001,
+        17.076,
+        63.24400000000001
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "124",
+      "atom": "NE",
+      "position_A": [
+        65.38,
+        17.995,
+        63.627
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "124",
+      "atom": "NH1",
+      "position_A": [
+        65.61,
+        15.984,
+        63.508
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "124",
+      "atom": "NH2",
+      "position_A": [
+        67.581,
+        17.074,
+        62.742000000000004
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "140",
+      "atom": "CD1",
+      "position_A": [
+        71.118,
+        5.96,
+        36.799
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "140",
+      "atom": "CG1",
+      "position_A": [
+        69.623,
+        5.68,
+        36.975
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "140",
+      "atom": "CG2",
+      "position_A": [
+        70.015,
+        6.337000000000001,
+        34.526
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "144",
+      "atom": "CG",
+      "position_A": [
+        64.90700000000001,
+        9.137,
+        30.105000000000004
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "144",
+      "atom": "ND2",
+      "position_A": [
+        65.708,
+        8.396,
+        30.894
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "144",
+      "atom": "OD1",
+      "position_A": [
+        65.128,
+        10.337,
+        29.917
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "21",
+      "atom": "OG",
+      "position_A": [
+        56.94700000000001,
+        -2.64,
+        27.818000000000005
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "230",
+      "atom": "CD",
+      "position_A": [
+        35.374,
+        -1.2040000000000002,
+        8.215
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "230",
+      "atom": "CE",
+      "position_A": [
+        34.399,
+        -1.786,
+        9.292
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "230",
+      "atom": "CG",
+      "position_A": [
+        36.825,
+        -1.43,
+        8.165
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "230",
+      "atom": "NZ",
+      "position_A": [
+        33.852,
+        -0.669,
+        10.0
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "231",
+      "atom": "CD",
+      "position_A": [
+        43.333000000000006,
+        -1.171,
+        3.011
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "231",
+      "atom": "CE",
+      "position_A": [
+        44.663,
+        -1.115,
+        3.834
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "231",
+      "atom": "CG",
+      "position_A": [
+        41.96000000000001,
+        -0.72,
+        3.5850000000000004
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "231",
+      "atom": "NZ",
+      "position_A": [
+        45.532,
+        -0.06,
+        4.289
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "233",
+      "atom": "CD",
+      "position_A": [
+        31.667000000000005,
+        -5.253,
+        7.708
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "233",
+      "atom": "CG",
+      "position_A": [
+        31.826000000000004,
+        -4.909,
+        6.216
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "233",
+      "atom": "CZ",
+      "position_A": [
+        29.093,
+        -4.769,
+        7.960000000000001
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "233",
+      "atom": "NE",
+      "position_A": [
+        30.303000000000004,
+        -5.269,
+        8.313000000000002
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "233",
+      "atom": "NH1",
+      "position_A": [
+        28.835,
+        -4.001,
+        6.857000000000001
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "233",
+      "atom": "NH2",
+      "position_A": [
+        27.888,
+        -4.914,
+        8.608
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "234",
+      "atom": "CD",
+      "position_A": [
+        38.60300000000001,
+        -7.661,
+        9.523
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "234",
+      "atom": "CG",
+      "position_A": [
+        38.775,
+        -6.583000000000001,
+        8.405000000000001
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "234",
+      "atom": "NE2",
+      "position_A": [
+        37.506,
+        -7.443,
+        10.299
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "234",
+      "atom": "OE1",
+      "position_A": [
+        39.394,
+        -8.638,
+        9.668
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "250",
+      "atom": "CG2",
+      "position_A": [
+        37.382,
+        23.444,
+        23.791000000000004
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "250",
+      "atom": "OG1",
+      "position_A": [
+        35.4,
+        24.103,
+        24.552
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "57",
+      "atom": "CG",
+      "position_A": [
+        71.983,
+        7.713000000000001,
+        47.818
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "57",
+      "atom": "OD1",
+      "position_A": [
+        70.961,
+        7.335000000000001,
+        47.169
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "57",
+      "atom": "OD2",
+      "position_A": [
+        71.983,
+        8.929,
+        48.018
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "61",
+      "atom": "CD",
+      "position_A": [
+        66.535,
+        16.196,
+        55.489
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "61",
+      "atom": "CG",
+      "position_A": [
+        66.775,
+        15.064000000000002,
+        54.40200000000001
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "61",
+      "atom": "OE1",
+      "position_A": [
+        65.368,
+        16.141,
+        55.81
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "61",
+      "atom": "OE2",
+      "position_A": [
+        67.386,
+        17.049,
+        55.963
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "107",
+      "atom": "CD",
+      "position_A": [
+        48.45300000000001,
+        9.997,
+        67.079
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "107",
+      "atom": "CE",
+      "position_A": [
+        47.733,
+        8.629,
+        66.991
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "107",
+      "atom": "CG",
+      "position_A": [
+        49.259,
+        10.733,
+        66.041
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "107",
+      "atom": "NZ",
+      "position_A": [
+        48.31700000000001,
+        8.03,
+        68.207
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "123",
+      "atom": "OG",
+      "position_A": [
+        60.739000000000004,
+        -24.157000000000004,
+        36.749
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "124",
+      "atom": "CD",
+      "position_A": [
+        64.361,
+        -25.455000000000002,
+        42.765
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "124",
+      "atom": "CG",
+      "position_A": [
+        63.230000000000004,
+        -24.436,
+        42.976
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "124",
+      "atom": "CZ",
+      "position_A": [
+        65.52800000000002,
+        -26.447000000000003,
+        44.333
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "124",
+      "atom": "NE",
+      "position_A": [
+        64.921,
+        -25.408000000000005,
+        44.074
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "124",
+      "atom": "NH1",
+      "position_A": [
+        65.44200000000001,
+        -27.334,
+        43.291
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "124",
+      "atom": "NH2",
+      "position_A": [
+        66.169,
+        -26.895000000000003,
+        45.277
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "140",
+      "atom": "CD1",
+      "position_A": [
+        68.665,
+        -10.55,
+        69.583
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "140",
+      "atom": "CG1",
+      "position_A": [
+        68.022,
+        -10.429000000000002,
+        68.201
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "140",
+      "atom": "CG2",
+      "position_A": [
+        67.089,
+        -11.846,
+        70.417
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "144",
+      "atom": "CG",
+      "position_A": [
+        63.385,
+        -14.056,
+        72.482
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "144",
+      "atom": "ND2",
+      "position_A": [
+        62.96600000000001,
+        -13.238000000000001,
+        71.557
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "144",
+      "atom": "OD1",
+      "position_A": [
+        64.576,
+        -14.452,
+        72.221
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "20",
+      "atom": "CD",
+      "position_A": [
+        63.03000000000001,
+        -6.125,
+        73.297
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "20",
+      "atom": "CG",
+      "position_A": [
+        63.074000000000005,
+        -7.279,
+        74.206
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "20",
+      "atom": "NE2",
+      "position_A": [
+        61.926,
+        -6.101000000000001,
+        72.565
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "20",
+      "atom": "OE1",
+      "position_A": [
+        63.958000000000006,
+        -5.338000000000001,
+        73.314
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "46",
+      "atom": "CD1",
+      "position_A": [
+        68.027,
+        -13.925,
+        58.95700000000001
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "46",
+      "atom": "CG1",
+      "position_A": [
+        67.618,
+        -15.099,
+        59.817
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "46",
+      "atom": "CG2",
+      "position_A": [
+        66.09300000000002,
+        -13.256,
+        60.92300000000001
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "57",
+      "atom": "CG",
+      "position_A": [
+        71.794,
+        -10.087,
+        55.30100000000001
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "57",
+      "atom": "OD1",
+      "position_A": [
+        71.001,
+        -10.155000000000001,
+        54.38700000000001
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": "57",
+      "atom": "OD2",
+      "position_A": [
+        72.271,
+        -9.031,
+        55.747
+      ]
+    }
+  ],
+  "uncertainty": "Added side-chain conformations are modeled, not experimental coordinates; unresolved loop/terminal residues remain absent."
+}

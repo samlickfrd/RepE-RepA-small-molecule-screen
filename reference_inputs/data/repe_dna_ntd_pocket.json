@@ -1,0 +1,136 @@
+{
+  "site": "dna_ntd_monomer",
+  "source_structure": "1REP",
+  "comparison_structure": "2Z9O",
+  "source_fpocket": {
+    "receptor": "1REP_monomer",
+    "pocket": 8,
+    "score": -0.13,
+    "druggability_score": 0.0,
+    "volume_A3": 573.126,
+    "n_spheres": 34,
+    "center_x": -7.918,
+    "center_y": 46.173,
+    "center_z": 48.455,
+    "min_sphere_to_res118_A": 14.918,
+    "min_sphere_to_linker_A": 17.766,
+    "min_sphere_to_DNA_A": 0.46,
+    "fraction_spheres_within_3A_DNA": 1.0,
+    "min_sphere_to_removed_partner_A": null,
+    "fraction_spheres_within_2A_removed_partner": null,
+    "linker_residues": "",
+    "interface_residues": "",
+    "DNA_contact_residues": "C:ALA65;C:ALA76;C:ARG124;C:ARG83;C:GLY125;C:SER75;C:SER79;C:TYR127;C:VAL64",
+    "lining_residues_5A": "C:ALA65;C:ALA76;C:ARG124;C:ARG83;C:GLY125;C:SER75;C:SER79;C:TYR127;C:VAL64",
+    "sphere_span_A": [
+      5.133,
+      7.004,
+      9.215
+    ],
+    "sphere_file": "data/repe_ntd_dna_alpha_spheres.pqr"
+  },
+  "residue_DNA_contacts": [
+    {
+      "residue": "C:VAL64",
+      "monomer_DNA_distance_A": 3.858,
+      "dimer_DNA_distances_A": {
+        "A:VAL64": 22.844,
+        "B:VAL64": 16.094
+      }
+    },
+    {
+      "residue": "C:ALA65",
+      "monomer_DNA_distance_A": 3.761,
+      "dimer_DNA_distances_A": {
+        "A:ALA65": 27.179,
+        "B:ALA65": 20.003
+      }
+    },
+    {
+      "residue": "C:SER75",
+      "monomer_DNA_distance_A": 2.415,
+      "dimer_DNA_distances_A": {
+        "A:SER75": 21.899,
+        "B:SER75": 15.517
+      }
+    },
+    {
+      "residue": "C:ALA76",
+      "monomer_DNA_distance_A": 3.876,
+      "dimer_DNA_distances_A": {
+        "A:ALA76": 19.543,
+        "B:ALA76": 11.917
+      }
+    },
+    {
+      "residue": "C:GLU77",
+      "monomer_DNA_distance_A": 2.585,
+      "dimer_DNA_distances_A": {
+        "A:GLU77": 20.116,
+        "B:GLU77": 13.512
+      }
+    },
+    {
+      "residue": "C:SER79",
+      "monomer_DNA_distance_A": 2.449,
+      "dimer_DNA_distances_A": {
+        "A:SER79": 18.334,
+        "B:SER79": 11.352
+      }
+    },
+    {
+      "residue": "C:LYS80",
+      "monomer_DNA_distance_A": 3.277,
+      "dimer_DNA_distances_A": {
+        "A:LYS80": 14.413,
+        "B:LYS80": 8.073
+      }
+    },
+    {
+      "residue": "C:ASP81",
+      "monomer_DNA_distance_A": 4.064,
+      "dimer_DNA_distances_A": {
+        "A:ASP81": 17.866,
+        "B:ASP81": 12.457
+      }
+    },
+    {
+      "residue": "C:ARG83",
+      "monomer_DNA_distance_A": 3.114,
+      "dimer_DNA_distances_A": {
+        "A:ARG83": 11.41,
+        "B:ARG83": 6.345
+      }
+    },
+    {
+      "residue": "C:ARG124",
+      "monomer_DNA_distance_A": 2.644,
+      "dimer_DNA_distances_A": {
+        "A:ARG124": 20.725,
+        "B:ARG124": 18.85
+      }
+    },
+    {
+      "residue": "C:GLY125",
+      "monomer_DNA_distance_A": 2.858,
+      "dimer_DNA_distances_A": {
+        "A:GLY125": 20.537,
+        "B:GLY125": 17.545
+      }
+    },
+    {
+      "residue": "C:TYR127",
+      "monomer_DNA_distance_A": 2.462,
+      "dimer_DNA_distances_A": {
+        "A:TYR127": 17.101,
+        "B:TYR127": 11.995
+      }
+    }
+  ],
+  "contact_cutoff_A": 4.5,
+  "interpretation": "Monomer-specific DNA-contact role of the N-terminal surface; does not imply pocket or ligand selectivity between states. DNA is intentionally omitted for competitive docking and retained in visualizations. Geometry scores do not establish druggability or PCN effect.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1171534/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2141803/"
+  ]
+}

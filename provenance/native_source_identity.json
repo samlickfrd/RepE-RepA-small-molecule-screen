@@ -1,0 +1,6 @@
+{
+  "restoration_manifest_sha256": "c078f45227cd933afd1c60a8044726399a5e170781a0ef7e0c697ff119922230",
+  "original_global_policy_plan_sha256": "df5f31214591a2d003748de5216f6eb2177ac022e758984c0ef7a928e64fb7a9",
+  "native_sources": "Exact code bytes recovered from hash-addressed restoration payloads",
+  "collection_date": "2026-12-15"
+}
