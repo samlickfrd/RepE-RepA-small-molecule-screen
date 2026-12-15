@@ -1,0 +1,121 @@
+status: REVIEW_ONLY; not configured for screening
+DNA_overlap_assessed: false
+biological_monomer_dimer_switch_validated: false
+coordinate_note: Centers refer only to their named receptor PDB; do not transfer coordinates
+  across models. Box dimensions enclose alpha spheres with padding, not validated
+  ligand poses.
+candidates:
+  e83_adjacent_single:
+    receptor_pdb: repa_single_chain_model_0.pdb
+    source_fpocket_id: 1
+    center:
+      x: -15.464
+      y: -4.115
+      z: 7.39
+    box_size:
+      x: 16.0
+      y: 16.0
+      z: 16.0
+    description: Recurring monomer-model cleft near E83; interface-adjacent, mechanism
+      unvalidated.
+    mean_lining_plddt: 90.09
+    druggability_score: 0.023
+    lining_residues_5A:
+    - A:11
+    - A:14
+    - A:148
+    - A:15
+    - A:151
+    - A:152
+    - A:16
+    - A:169
+    - A:172
+    - A:173
+    - A:83
+    - A:84
+    - A:85
+    matches_in_other_samples:
+      repa_single_chain_model_2:
+        pocket: 7
+        lining_Jaccard_best_chain_assignment: 0.857
+        druggability_score: 0.541
+      repa_single_chain_model_1:
+        pocket: 6
+        lining_Jaccard_best_chain_assignment: 0.857
+        druggability_score: 0.108
+  e83_adjacent_two_chain:
+    receptor_pdb: repa_two_chain_model_1.pdb
+    source_fpocket_id: 21
+    center:
+      x: -8.569
+      y: 0.978
+      z: 7.465
+    box_size:
+      x: 16.0
+      y: 16.0
+      z: 16.0
+    description: Shallow E83-adjacent cleft on intact two-chain sample 1; low geometric
+      druggability.
+    mean_lining_plddt: 83.28
+    druggability_score: 0.0
+    lining_residues_5A:
+    - A:16
+    - A:17
+    - A:175
+    - A:18
+    - A:79
+    - A:80
+    - A:81
+    - A:83
+    - A:85
+    - B:79
+    matches_in_other_samples:
+      repa_two_chain_model_2:
+        pocket: 2
+        lining_Jaccard_best_chain_assignment: 0.769
+        druggability_score: 0.036
+      repa_two_chain_model_0:
+        pocket: 1
+        lining_Jaccard_best_chain_assignment: 0.526
+        druggability_score: 0.462
+  r43_n99_e115_two_chain:
+    receptor_pdb: repa_two_chain_model_1.pdb
+    source_fpocket_id: 3
+    center:
+      x: 3.415
+      y: -6.088
+      z: -5.884
+    box_size:
+      x: 16.0
+      y: 16.0
+      z: 16.0
+    description: Interface cavity near R43/R46/N99/E115; local confidence high, druggability
+      low; shape differs in sample 0.
+    mean_lining_plddt: 91.62
+    druggability_score: 0.003
+    lining_residues_5A:
+    - A:111
+    - A:112
+    - A:113
+    - A:114
+    - A:115
+    - A:43
+    - A:46
+    - A:99
+    - B:111
+    - B:112
+    - B:113
+    - B:114
+    - B:115
+    - B:43
+    - B:46
+    - B:99
+    matches_in_other_samples:
+      repa_two_chain_model_2:
+        pocket: 1
+        lining_Jaccard_best_chain_assignment: 0.875
+        druggability_score: 0.0
+      repa_two_chain_model_0:
+        pocket: 3
+        lining_Jaccard_best_chain_assignment: 0.105
+        druggability_score: 0.002

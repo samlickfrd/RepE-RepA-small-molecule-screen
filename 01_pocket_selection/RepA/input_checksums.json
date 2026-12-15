@@ -1,0 +1,7 @@
+{
+  "data/repA_pSC101_reference.fasta": "3fef59a97dd611840f3c1efe5e1d5dcbcbc61b74efebfcdba705ee8cb4e8feea",
+  "data/repA_pSC101_reference_provenance.json": "563d74091599e6ae45facfd0b618687aa086ff9245cfe86b3e720a21c8e613bf",
+  "data/repa_reference_msa.csv": "776c18f6eda22fb9627905e745199ead7291876080179de911fdc5194dda1ca8",
+  "inputs/repa_single_chain.yaml": "9b72372a19e315ff72c2dca99f35cfc622fdb82bc371ac6ed5687f882b740194",
+  "inputs/repa_two_chain.yaml": "de25026266f7b2f8986a2d74580689ae9b915414e0d6a724318f2caf2650ddb4"
+}

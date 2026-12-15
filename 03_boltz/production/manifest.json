@@ -1,0 +1,32 @@
+{
+  "scope": "Separate Boltz CCD atom-label compatibility repair; source cohorts unchanged; two-GPU cap unchanged; final AMBER not launched",
+  "files": {
+    "README.txt": "8a96f2b3cb79b3da24605a2351ab3043074c50bd698633652ade60ce58ec25f3",
+    "boltz_inputs.py": "421138ce481a31526c07ae12f859946ad6f3cf557b11249f3d5f02079376bee9",
+    "boltz_outputs.py": "877dee27b745b1c775800ee03aa747c409986831198ba13ebe3bcccaf83efc09",
+    "boltz_stage.py": "1920b9032b8211079ed0952fdfae27766cc6ce85a58d83b3148b118b4445be52",
+    "ccd_inputs.py": "159ee08e3ac6b3758e791969eff23dee5fe85a75ad257b8d00c7e521f3e7b52a",
+    "cohorts.py": "2e791952b464623654eaea4b9ae72db642d58204821e4c1f18b6285e64c53112",
+    "fixtures/dimer/record.json": "9ce2f97049f941d1b9ba27d0928cd71d6500ef5ef84adbaf311f2bab2d8b05ae",
+    "fixtures/dimer/sample_0.pdb": "13cd9a41821407762857cafd6f5787d66634482201deaa1ab9b25ba41a7befd3",
+    "fixtures/dimer/sample_1.pdb": "4a37c302d85756a4ffdbe73f443af1481373d04078a7d80ab90f158676fcca48",
+    "fixtures/dimer/sample_2.pdb": "6fb521068f6404b67e5795e08097a4591d729f5e4d29aba6ed94580bf7a41f46",
+    "fixtures/monomer/record.json": "97a8d1a128dab119ffbdbf6162073ba4114342f37c95388007069713f979d042",
+    "fixtures/monomer/sample_0.pdb": "fcfc8f7c7eed475dc865192b3745288ad6a7e84a5c2b79b3c49a1512f3ea25fc",
+    "fixtures/monomer/sample_1.pdb": "dd0ab7e367fe35852ead3e2d18c18464041fde974205cc5db1304305f7a37dc8",
+    "fixtures/monomer/sample_2.pdb": "0e400d209e6bffa4aef79adc7cf435134a53d186ab8625186a6d0f2eae3ae0c6",
+    "fixtures/silicon_input.json": "45da2755bbe70f0a9e4f7a05ff842c13653682ce815e4f44453b1685a6beef48",
+    "native_population.py": "94779c41c7917b537a51149b23d72b6edbc7f682041d178a6cbe196041e3da1e",
+    "parser_preflight.py": "522b6119143e691cee12a03bef2ecb9bc29f9117be7d6f8452df66cfd88ee08d",
+    "pilot_reference.json": "f732ff60163be87f11c363a7faeff97fd4ddb5df9138c4492889b3c003c87e21",
+    "reference.json": "91384f34b7da06cb5e7c9f1fae88412d6dc205938da46546268db006585e4bff",
+    "repair_reference.json": "f2f359df808c0e1b59711f7c8f6fbe7975338f66bde9933d7146e4ed784aa19a",
+    "selection.py": "4ed5f26c2e9bec5f4ef4d5035fff117209e4b273065e9f72ade37a732bf7a170",
+    "test_boltz.py": "b9b00078f44e8635ffeb710c4bf7818cd897ff88f11dd31b64cffb2ccb3a94e2",
+    "test_ccd.py": "213230513f311b7878857eeda70a14f7a905d0cac22445fc5f7ec886d39f571b",
+    "test_cohorts.py": "9cb6f68e15161c32a898cc960063abeb6def07258bddec55b8b950b720a2557d",
+    "test_selection.py": "c43656e8263403f8447b230281317e6a5e4af8831e23dff9cf614de385a77755",
+    "worker.sh": "d9a810c305fd49684c6c8c9b00cbe9337c13a7d6d2cd9915a46544c040dea283"
+  },
+  "local_validation": "23 existing tests passed; additional native RepE silicon installed-parser regression passed; actual O2 CPU parser and GPU canary gates required."
+}

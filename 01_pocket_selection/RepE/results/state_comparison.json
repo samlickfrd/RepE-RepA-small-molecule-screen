@@ -1,0 +1,7 @@
+{
+  "fit": "2Z9O chain B NTD to 1REP chain C NTD, common CA atoms 21-132; no outlier rejection",
+  "n_CA_pairs": 90,
+  "RMSD_A": 2.654,
+  "dimer_B6_mapped_sphere_fraction_within_2A_monomer_atoms": 0.64,
+  "interpretation": "The B6 cavity geometry is not preserved in this monomer crystal conformation relative to the NTD. Cavity samples are not a ligand; this does not quantify binding preference or prove allosteric coupling."
+}

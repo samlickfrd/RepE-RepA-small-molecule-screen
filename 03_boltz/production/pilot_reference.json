@@ -1,0 +1,53 @@
+{
+  "plan_sha256": "fabd0ad75b5952daa92477a0bd86dc6ae36e6b3cab10101ed37888938255b9bf",
+  "entries": {
+    "RepA_e83_single__iccb_0110403": {
+      "result_sha256": "78f4cd6466b3df6479cedb48926cef8b9a22aef747e51d977c029d13a27c2926",
+      "model_sha256": {
+        "0": "5cf064e5e030df699a4bd3faa23e3c80045d8ad3606464c1193f2622751e750a",
+        "1": "414dd3f77c1ef6feed37325511c7e0bf6820c4439b2a8fe0156902df403947fc",
+        "2": "1a5bc740e4fd6dd6dd36fc0ca99b4e2679827d306707ca9ee6a58d0b959c78dc"
+      }
+    },
+    "RepA_e83_single__iccb_0136165": {
+      "result_sha256": "e139c858957bc3f2f6d9c460bdd003e9c3102537e9f4ada8287d5467ff5a15e9",
+      "model_sha256": {
+        "0": "fcfc8f7c7eed475dc865192b3745288ad6a7e84a5c2b79b3c49a1512f3ea25fc",
+        "1": "dd0ab7e367fe35852ead3e2d18c18464041fde974205cc5db1304305f7a37dc8",
+        "2": "0e400d209e6bffa4aef79adc7cf435134a53d186ab8625186a6d0f2eae3ae0c6"
+      }
+    },
+    "RepA_e83_single__iccb_0138370": {
+      "result_sha256": "30a773611e1661740acaeac5a4a46ab56fce3f545919054f705d929b20c9c422",
+      "model_sha256": {
+        "0": "d62a6e9086c1eb568cfbd4638e184dcd4bc934416deadee234433293780a8931",
+        "1": "d374bed6c088f9a6f483e8ee8e71ee4f50363ff02acc9d75185e65d32cb6a856",
+        "2": "b3f9aab24ad8f65d5270e2dfa0928a474295a6c5f358441711f19b03d4d70e9a"
+      }
+    },
+    "RepA_r43_n99_e115_dimer__iccb_0065574": {
+      "result_sha256": "eb4f6c57d14f5ab5cb470d1a131c5105421a01b99294a08c0f9871be904945ed",
+      "model_sha256": {
+        "0": "f5a8381934123a2d70a9839fc5133418be6d7343faf11f48e3d98729cbfdaf97",
+        "1": "56c6d3d63463d27c1bb4e85491ed915c7ca9bf07b7596e710f2683fe879b37a3",
+        "2": "0a48486635ea555c91f12c3991006c5d3b17d180f71d32717c1cad558fdddb55"
+      }
+    },
+    "RepA_r43_n99_e115_dimer__iccb_0075060": {
+      "result_sha256": "9b19d88bb359c19633052a999c2368c1dbafbe6d604fbb45bf2d8812c6df2bec",
+      "model_sha256": {
+        "0": "27e7ae036d690080c3740aa69a9a5eae8f1945557bef9555c76111c8324a00f1",
+        "1": "82273e120de54c8785a73cb8232f7b47e1cbea270c3c7771dd624dc45ca46874",
+        "2": "bc78947de8a593d0daaa1120c739062896a4bdeb7de788888254a6a6dd2a1cdf"
+      }
+    },
+    "RepA_r43_n99_e115_dimer__iccb_0188537": {
+      "result_sha256": "247b020bfd7d5f1a4f76cf89a19e07a8a6a27008780b0fcc1f2da32f37072156",
+      "model_sha256": {
+        "0": "13cd9a41821407762857cafd6f5787d66634482201deaa1ab9b25ba41a7befd3",
+        "1": "4a37c302d85756a4ffdbe73f443af1481373d04078a7d80ab90f158676fcca48",
+        "2": "6fb521068f6404b67e5795e08097a4591d729f5e4d29aba6ed94580bf7a41f46"
+      }
+    }
+  }
+}

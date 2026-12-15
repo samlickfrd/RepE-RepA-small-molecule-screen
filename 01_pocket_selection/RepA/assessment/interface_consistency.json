@@ -1,0 +1,17 @@
+[
+  {
+    "first": "repa_two_chain_model_0",
+    "second": "repa_two_chain_model_1",
+    "interface_residue_Jaccard_best_homodimer_chain_assignment": 0.4642857142857143
+  },
+  {
+    "first": "repa_two_chain_model_0",
+    "second": "repa_two_chain_model_2",
+    "interface_residue_Jaccard_best_homodimer_chain_assignment": 0.4909090909090909
+  },
+  {
+    "first": "repa_two_chain_model_1",
+    "second": "repa_two_chain_model_2",
+    "interface_residue_Jaccard_best_homodimer_chain_assignment": 0.8620689655172413
+  }
+]

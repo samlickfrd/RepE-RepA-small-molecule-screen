@@ -1,0 +1,20 @@
+{
+  "scope": "Wait for original jobs, preserve completed predictions, recover only missing outputs with single-input affinity/cofold cases. No final AMBER submission.",
+  "files": {
+    "README.txt": "8594f7a31bf470ced5bd846786b41511029741f059dcff588e510e460acf71ac",
+    "fixtures/raw/predictions/my_test/confidence_my_test_model_0.json": "ead004f5b915d2473bab6ca1fe3c88f5a06acc884a2f3f8be436be4a70d669a4",
+    "fixtures/raw/predictions/my_test/my_test_model_0.pdb": "62da741d980a969fcf097537013af92cba02ff7b384561e8494d153134b0d3a1",
+    "fixtures/raw/predictions/my_test/pre_affinity_my_test.npz": "06af5b59504b00e0ff0d3f331ef9b71d1dd9c3d3da0e746e9e216fad09e6b7c5",
+    "fixtures/raw/processed/constraints/my_test.npz": "cf332520f17ca5ee27ea35272b123d852db742f3fd0e4d2adbf816370cadd1cc",
+    "fixtures/raw/processed/mols/my_test.pkl": "e3e554ccdaabfc2dd2418caa56d8f69c62b096aecdb85300ee0993601ffcf316",
+    "fixtures/raw/processed/msa/my_test_0.npz": "37e640afa60b199e39640a72477f328f16f2f108374ac9df362e131048be902d",
+    "fixtures/raw/processed/records/my_test.json": "b37fea9e12082184b6f072535b57724456ca11ec4f5c66cbbe193e232eba48c7",
+    "fixtures/raw/processed/structures/my_test.npz": "5dae463442161cec92cce2fe0ea75127f9bdd60478be2b4f99251403a2b558c0",
+    "raw_outputs.py": "58ca952cf84ba740c6fe5c154a7a360d5d666094d500d5e3f472cfa97fce7f39",
+    "recover.py": "bdf6d4c34d570a731f6f50f6ba3c53d70e117d38f81dbfe63314fa2194e5cf15",
+    "reference.json": "31554cd1e0790680e7d5aca9c77872c0984de28a657aec942bdca23ee397f089",
+    "test_recovery.py": "26a65c0dfa2fa1703fa0adbad0996799cec12b0272865e87af9a56918ec0a076",
+    "worker.sh": "3634c7602772132af45043427d0be0c6d5d88070b94c6d6da0e5f1d70737e67f"
+  },
+  "local_tests": "Eight tests passed, including installed-library mixed-batch reproduction, installed preprocessing/filter resume path, full-precision structure matching, and copied Slurm startup."
+}

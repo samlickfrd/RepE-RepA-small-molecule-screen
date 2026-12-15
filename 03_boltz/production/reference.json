@@ -1,0 +1,57 @@
+{
+  "global_policy_sha256": "df5f31214591a2d003748de5216f6eb2177ac022e758984c0ef7a928e64fb7a9",
+  "source_normalization_module_sha256": "c498050d9768e46c5ffc2ea3b666174ce44593179e7d432ea8957a01ec5363df",
+  "completed_tables_sha256": {
+    "RepA_e83_single": {
+      "results/RepA_e83_single/gnina_final_results.csv": "8528bb4a0e4dabbaad9181665c05e5f35fd475fc0088195892c5d935882ff159",
+      "results/RepA_e83_single/gnina_input_hits.csv": "e2456db64a49d0e98b4d3c4c4b35f136e7dc19d641739c68d0f8d9d68c708851",
+      "results/RepA_e83_single__c00/gnina_final_results.csv": "d9579152237499235be5d615796a2e06bf4ef3e54258f8583c19da1eba3fb062",
+      "results/RepA_e83_single__c01/gnina_final_results.csv": "10cc4dd7aa2c9933b74f5d11171003cf64f6a219d4761b59ca2fae92c082e249",
+      "results/RepA_e83_single__c02/gnina_final_results.csv": "79ff505701b7056fb5a7b9b611a7b9a241616b7e5049a734ff9af635d6124c32"
+    },
+    "RepA_r43_n99_e115_dimer": {
+      "results/RepA_r43_n99_e115_dimer/gnina_final_results.csv": "bff976592ed97f23dbbd1d408f369d6e8e2d53cd191eab0d7f556de2ea4e8002",
+      "results/RepA_r43_n99_e115_dimer/gnina_input_hits.csv": "e6f097375e8add19ba4e5c1af767e9aaccb7ed88a0b678b5e064ad52b5ff5edd",
+      "results/RepA_r43_n99_e115_dimer__c00/gnina_final_results.csv": "b50e8ceabd965222ad611d7b48b21e5e02e9f216b0f825a83ea91afae1ba537f",
+      "results/RepA_r43_n99_e115_dimer__c01/gnina_final_results.csv": "8f55e3eb4dc7722f01a3ffdce59c6b847eee126f515cc1541ef53543f451528f",
+      "results/RepA_r43_n99_e115_dimer__c02/gnina_final_results.csv": "949273a93d3c84ff593059850b66da039339c7be6a8a54e780b7ddcdc0bf799b"
+    },
+    "RepE_dimerization": {
+      "results/RepE_dimerization/gnina_final_results.csv": "87149163c0d803e27691714b55f6d218bf17808b775a9d3b6f360138deff1f8f",
+      "results/RepE_dimerization/gnina_input_hits.csv": "98972cf44dd796aa2fca718ba7bc609c215956ed22a4b3a5e0cbf51a8567eeef",
+      "results/RepE_dimerization__c00/gnina_final_results.csv": "17e1c65f0ce0b625455acca4b0acc9927edd6ba831acbf0ffb1e8651daa721f9",
+      "results/RepE_dimerization__c01/gnina_final_results.csv": "50b08874a889c3e1ae1b8a8c487e7ca79958850cf4f4178302ea18a27935182f",
+      "results/RepE_dimerization__c02/gnina_final_results.csv": "78c43523107c81a3893781547c8ef68092707c7f599d2da1ca75f7d253a5ee19"
+    },
+    "RepE_dna_ntd_monomer": {
+      "results/RepE_dna_ntd_monomer/gnina_final_results.csv": "3dc96b298e2922f8aedafb10c570c1e7b8a91cf7030721cf9b93b727f8361547",
+      "results/RepE_dna_ntd_monomer/gnina_input_hits.csv": "052178e5695c6d632c13fa075228de818b044af2e5b624d8345340aa9045c338",
+      "results/RepE_dna_ntd_monomer__c00/gnina_final_results.csv": "6a3f11b362e417c56d80004749f3d95af45e1e2a7e4e043355b760c84ef9b500",
+      "results/RepE_dna_ntd_monomer__c01/gnina_final_results.csv": "99ffca2c22cb9f5f6adcabef7dd77853e4f7408896071bf89d4482fb362fe7a3",
+      "results/RepE_dna_ntd_monomer__c02/gnina_final_results.csv": "420127ab373cfec66ce91a60860cf86563392b4fdeb5b17354f9621eee643511"
+    },
+    "RepE_linker_monomer": {
+      "results/RepE_linker_monomer/gnina_final_results.csv": "0182a6f319e85975b53941710f1e0c2e223cb717870cf116a262071fe53ccbc5",
+      "results/RepE_linker_monomer/gnina_input_hits.csv": "9bcbb6726b694a482cce562f01bfdb08e9f591c76e7ac863cecc5257bb608444",
+      "results/RepE_linker_monomer__c00/gnina_final_results.csv": "848f17d313cc187e7caa4192be435ec6008987427f8d0d15892a88f579097d2b",
+      "results/RepE_linker_monomer__c01/gnina_final_results.csv": "740a589778b615e55ab65632f79e34682a5e670fd98b71bb9181a88838643b5d",
+      "results/RepE_linker_monomer__c02/gnina_final_results.csv": "9734a2f9e149c83b75ae404d54386c54c0a4594a6d6ff2f2f23cd505a4cfd04c"
+    }
+  },
+  "config_sha256": "6349697e9caf2bed486bf79a3ae13299b0b0b3139222bfcc477c1484169c52bc",
+  "source_library_sha256": "54fe5989486f7f08080ec41d1261143acb3f5d3e0d9d2a58bf6372ce57e30de0",
+  "reviewed_linker_dimer_cutoff": {
+    "status": "FINALIZED_WITH_REVIEWED_GNINA_CUTOFF",
+    "parent": "RepE_linker_dimer_B",
+    "uncompleted_attempts": 334,
+    "selected_molecules": 29177,
+    "final_tables_sha256": {
+      "results/RepE_linker_dimer_B/gnina_final_results.csv": "0f7b0fdd5815c22e84c974f3bee6c328445013fbaab49fed1f1b0beef6ef94b5",
+      "results/RepE_linker_dimer_B/gnina_input_hits.csv": "2dede74bde30019639b8ced9484824d875e73c19dc220cb1fcb6acf36888ce81",
+      "results/RepE_linker_dimer_B__c00/gnina_final_results.csv": "e068b997e9c32d0566317a3fe410ca80ccf2bbde33aa1ebeb3b494de1db99d5b",
+      "results/RepE_linker_dimer_B__c01/gnina_final_results.csv": "dc127e9681d9101fc95bbe2d070d54e42c9f0e0221cd25db4f9da66f34f3885d",
+      "results/RepE_linker_dimer_B__c02/gnina_final_results.csv": "55dbc458671cf929cac2c019bc6018e6d3115671cde79d32623cd7910c30399b"
+    },
+    "proof_sha256": "0171fae94c666f82bae72006ac4a8be4d24ab3c5f5a67ae0faaed0011c1bb5aa"
+  }
+}

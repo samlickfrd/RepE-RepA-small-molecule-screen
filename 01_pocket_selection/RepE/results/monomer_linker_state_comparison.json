@@ -1,0 +1,38 @@
+{
+  "method": "Map monomer pocket7 sphere centers after separate NTD (21-132) or CTD (160-246) fits into dimer coordinates; count centers <2 A from protein atoms. No outlier rejection.",
+  "results": [
+    {
+      "target_chain": "A",
+      "aligned_domain": "NTD",
+      "n_CA_pairs": 91,
+      "fit_RMSD_A": 2.749,
+      "fraction_mapped_monomer_pocket7_centers_within_2A_target_protomer": 0.0,
+      "fraction_within_2A_partner": 0.0
+    },
+    {
+      "target_chain": "A",
+      "aligned_domain": "CTD",
+      "n_CA_pairs": 87,
+      "fit_RMSD_A": 0.538,
+      "fraction_mapped_monomer_pocket7_centers_within_2A_target_protomer": 0.078,
+      "fraction_within_2A_partner": 0.0
+    },
+    {
+      "target_chain": "B",
+      "aligned_domain": "NTD",
+      "n_CA_pairs": 90,
+      "fit_RMSD_A": 2.654,
+      "fraction_mapped_monomer_pocket7_centers_within_2A_target_protomer": 0.172,
+      "fraction_within_2A_partner": 0.0
+    },
+    {
+      "target_chain": "B",
+      "aligned_domain": "CTD",
+      "n_CA_pairs": 87,
+      "fit_RMSD_A": 0.692,
+      "fraction_mapped_monomer_pocket7_centers_within_2A_target_protomer": 0.25,
+      "fraction_within_2A_partner": 0.0
+    }
+  ],
+  "interpretation": "Geometric diagnostics, not ligand clashes or a calibrated binding preference. Strong alignment dependence limits a categorical claim that the pocket disappears."
+}

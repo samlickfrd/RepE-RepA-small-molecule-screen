@@ -1,0 +1,68 @@
+REPE POCKET SELECTION — 18 OCTOBER 2026
+
+Completed: fpocket 4.0 with default detection parameters on protein-only heavy-atom coordinates from 1REP (chain C), 2Z9O (A+B), and each isolated 2Z9O protomer.
+DNA was retained separately for contact and exclusion checks. Original source repository was not edited. No compound docking or Boltz prediction was run.
+
+RESULTS AND INTERPRETATION
+
+The existing interface box already covers 93.3% of fpocket monomer pocket 1 sphere centers. Retain this region near residue 118.
+A minimal 1-A-grid shift meeting the defined geometric criteria is [3, 0, 2] A, to center [8.76, 44.27, 60.33] A, retaining the 20 x 20 x 20 A cube.
+The shift keeps all resolved residue-118 heavy atoms inside, covers 94.4% of pocket-1 sphere centers, and increases nearest DNA-atom to box clearance from 0.779 to 3.498 A.
+This search-box metric is not proof that ligand poses avoid DNA. Inspect complete poses with the original DNA restored; ligand atoms can extend beyond the search region.
+
+interface118_shifted
+Priority: retain as primary interface site
+Existing interface region with a geometric box adjustment. Mutant crystal coordinates remain the starting receptor.
+Receptor: 1REP_monomer; fpocket ID 1; center [8.76, 44.27, 60.33] A; box [20, 20, 20] A.
+fpocket score 0.283; druggability 0.74; sampled volume 866.232 A^3.
+Linker residues within 5 A of a sphere center: none.
+Protein-DNA contact residues in that neighborhood: C:ARG83;C:SER121;C:TYR127.
+Closest cavity sphere center to DNA: 3.798 A.
+Box-to-DNA-atom clearance: 3.498 A.
+No crystallographically unresolved side-chain atoms were listed for the selected 5-A lining residues. Neighboring unresolved loops or termini may still affect cavity geometry.
+
+linker_dimer_B
+Priority: additional candidate for a limited pilot
+Near B152-B156; detected with both protomers present. Strong fpocket druggability, but conformational and chain asymmetry require checking. Binding could stabilize the dimer.
+Receptor: 2Z9O_dimer; fpocket ID 6; center [49.602, -21.753, 64.06] A; box [20, 18, 16] A.
+fpocket score 0.084; druggability 0.886; sampled volume 574.339 A^3.
+Linker residues within 5 A of a sphere center: B:GLU153;B:GLU156;B:LYS155;B:SER152;B:THR154.
+Protein-DNA contact residues in that neighborhood: none.
+Closest cavity sphere center to DNA: 10.838 A.
+Box-to-DNA-atom clearance: 3.667 A.
+No crystallographically unresolved side-chain atoms were listed for the selected 5-A lining residues. Neighboring unresolved loops or termini may still affect cavity geometry.
+
+linker_monomer
+Priority: exploratory comparison; low confidence
+Near C146-C153 at an interdomain cleft. Clear of the original DNA, but poor fpocket score/druggability. This is not established to be the same pocket as linker_dimer_B.
+Receptor: 1REP_monomer; fpocket ID 7; center [21.958, 48.991, 30.443] A; box [20, 18, 20] A.
+fpocket score -0.07; druggability 0.0; sampled volume 824.376 A^3.
+Linker residues within 5 A of a sphere center: C:ARG150;C:GLN148;C:GLU153;C:PHE146;C:PHE149;C:THR147.
+Protein-DNA contact residues in that neighborhood: none.
+Closest cavity sphere center to DNA: 21.667 A.
+Box-to-DNA-atom clearance: 9.371 A.
+
+
+FILES AND REPRODUCTION
+
+run_analysis.py: extracts receptors, runs fpocket and computes contact annotations/domain fits.
+summarize.py: reproduces the box search, candidate configs, plot and this report.
+configs/: three complete candidate YAML files compatible with the current Snakefile; no default configuration was changed.
+inputs/: extracted receptors and full raw fpocket output folders, preserving source coordinate frames.
+results/pockets.tsv and pockets.json: all 72 detected cavities across four receptor contexts; contexts contain repeated sites and are not 72 unique sites.
+results/provenance.json: source file hashes and thresholds; unresolved_coordinates.json: deposited missing-coordinate annotations.
+view_pockets.py: in PyMOL use 'run /absolute/path/to/view_pockets.py'; three scenes include DNA, linker and residue 118. PyMOL was not installed in the analysis runtime, so that view script was syntax-checked but not executed.
+Reproduce with Python containing Biopython, NumPy, SciPy, PyYAML and Matplotlib:
+  python run_analysis.py --source /path/to/small-molecule-screen --fpocket /path/to/fpocket
+  python summarize.py
+
+To use one staged config from the original screen repository, run Snakemake with --configfile /absolute/path/to/configs/<site>.yaml. The usual pipeline may perform its full downstream work; this analysis did not start it.
+Config file paths point to this machine. After moving the package to HMS, rerun both scripts with the HPC repository and fpocket paths to regenerate them.
+Box sizes for the additional sites cover all detected sphere centers with approximately 4 A padding per side; they are starting search regions, not experimentally validated boundaries.
+
+METHOD REFERENCES
+
+fpocket documentation: https://github.com/Discngine/fpocket/blob/master/doc/GETTINGSTARTED.md
+RepE structural comparison: https://pmc.ncbi.nlm.nih.gov/articles/PMC2141803/
+1REP: https://www.rcsb.org/structure/1REP
+2Z9O: https://www.rcsb.org/structure/2Z9O

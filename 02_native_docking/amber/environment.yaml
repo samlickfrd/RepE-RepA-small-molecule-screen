@@ -1,0 +1,15 @@
+name: ambertools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - ambertools
+  - python>=3.11
+  - numpy
+  - pyyaml
+  - rdkit
+  - meeko=0.8.0
+  - gemmi
+  - scipy
+  - snakemake-minimal>=8
+  - pytest

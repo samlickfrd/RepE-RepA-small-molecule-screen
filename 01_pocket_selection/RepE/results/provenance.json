@@ -1,0 +1,41 @@
+{
+  "source_files": {
+    "/Users/sam/Harvard Files/Senior Thesis/small-molecule-screen/PyMol/RepE_monomer.cif": "11c2ceefdca82572a3df10bc58efe1c123a36c7245708595282707e7282fdb66",
+    "/Users/sam/Harvard Files/Senior Thesis/small-molecule-screen/PyMol/RepE_dimer.cif": "21eb1e52ea65b416b53bf8664d66358e050c290f771a21162df47d18562a46da"
+  },
+  "config_file": "/Users/sam/Harvard Files/Senior Thesis/small-molecule-screen/config.yaml",
+  "config_sha256": "aac225aad08650834d6ba4d2be0b76668ecfa99d96b5b20ced05bda572a5aa84",
+  "fpocket_executable": "/opt/anaconda3/bin/fpocket",
+  "fpocket_parameters": "defaults; protein heavy atoms only; no DNA",
+  "DNA_contact_cutoff_A": 4.5,
+  "lining_neighborhood_cutoff_A": 5.0,
+  "existing_box": {
+    "center": [
+      5.76,
+      44.27,
+      58.33
+    ],
+    "size": [
+      20,
+      20,
+      20
+    ],
+    "dna_atoms_inside_box": 0,
+    "min_dna_atom_to_box_A": 0.779,
+    "pocket_1_sphere_fraction_in_box": 0.933,
+    "pocket_2_sphere_fraction_in_box": 0.0,
+    "pocket_3_sphere_fraction_in_box": 0.0,
+    "pocket_4_sphere_fraction_in_box": 0.0,
+    "pocket_5_sphere_fraction_in_box": 0.0,
+    "pocket_6_sphere_fraction_in_box": 0.0,
+    "pocket_7_sphere_fraction_in_box": 0.0,
+    "pocket_8_sphere_fraction_in_box": 0.0
+  },
+  "caveats": [
+    "Cavities are detected after DNA removal, then checked against DNA in the original complex.",
+    "Isolated dimer protomers retain the dimer conformation and are not active monomer models.",
+    "Allosteric action and direction of state stabilization are untested.",
+    "Missing residues are not rebuilt; coordinates retain each source's frame.",
+    "Sphere centers are cavity samples, not ligand atoms or an explicit pocket boundary."
+  ]
+}

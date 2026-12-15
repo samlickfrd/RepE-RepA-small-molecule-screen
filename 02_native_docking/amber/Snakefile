@@ -1,0 +1,163 @@
+"""Optional MD pilot. Invoke from repository root with -s amber/Snakefile."""
+configfile: "amber/config.yaml"
+
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(workflow.basedir).parent / "scripts"))
+from amber_workflow import load_settings, screen_inputs, complex_records
+
+SETTINGS_FILE = config.get("settings_file", "amber/config.yaml")
+SETTINGS = load_settings(SETTINGS_FILE)
+_, SCREEN, _ = screen_inputs(SETTINGS)
+ROOT = f"{SCREEN['results_dir']}/amber_pilot"
+REPLICATES = list(range(SETTINGS["replicates"]))
+COMPLEXES = complex_records(SETTINGS)
+STAGES = {"heat": "min", "equilibrate": "heat", "production": "equilibrate"}
+GPU = int(SETTINGS["md_engine"] == "pmemd.cuda")
+
+rule all:
+    input:
+        f"{ROOT}/ensemble/manifest.json"
+
+rule amber_prepare_receptor:
+    input:
+        receptor=SCREEN["receptor_pdb"], settings=SETTINGS_FILE,
+        screen=SETTINGS["screen_config"]
+    output:
+        top=f"{ROOT}/receptor/system.prmtop",
+        coordinates=f"{ROOT}/receptor/system.inpcrd",
+        provenance=f"{ROOT}/receptor/provenance.json"
+    shell:
+        "python scripts/amber_workflow.py prepare --config {input.settings:q} --root {ROOT:q}"
+
+rule amber_apo_minimize:
+    input:
+        top=rules.amber_prepare_receptor.output.top,
+        coordinates=rules.amber_prepare_receptor.output.coordinates,
+        settings=SETTINGS_FILE
+    output:
+        restart=f"{ROOT}/apo/rep{{replicate}}/min.rst7",
+        done=f"{ROOT}/apo/rep{{replicate}}/min.done.json"
+    resources:
+        gpu=GPU
+    shell:
+        "python scripts/amber_workflow.py md --config {input.settings:q} --root {ROOT:q} --stage min --replicate {wildcards.replicate}"
+
+rule amber_apo_dynamics:
+    input:
+        previous=lambda wc: f"{ROOT}/apo/rep{wc.replicate}/{STAGES[wc.stage]}.rst7",
+        previous_done=lambda wc: f"{ROOT}/apo/rep{wc.replicate}/{STAGES[wc.stage]}.done.json",
+        top=rules.amber_prepare_receptor.output.top,
+        coordinates=rules.amber_prepare_receptor.output.coordinates,
+        settings=SETTINGS_FILE
+    output:
+        restart=f"{ROOT}/apo/rep{{replicate}}/{{stage}}.rst7",
+        trajectory=f"{ROOT}/apo/rep{{replicate}}/{{stage}}.nc",
+        done=f"{ROOT}/apo/rep{{replicate}}/{{stage}}.done.json"
+    wildcard_constraints:
+        stage="heat|equilibrate|production"
+    resources:
+        gpu=GPU
+    shell:
+        "python scripts/amber_workflow.py md --config {input.settings:q} --root {ROOT:q} --stage {wildcards.stage} --replicate {wildcards.replicate}"
+
+rule amber_cluster:
+    input:
+        trajectories=expand(f"{ROOT}/apo/rep{{replicate}}/production.nc", replicate=REPLICATES),
+        done=expand(f"{ROOT}/apo/rep{{replicate}}/production.done.json", replicate=REPLICATES),
+        top=rules.amber_prepare_receptor.output.top,
+        coordinates=rules.amber_prepare_receptor.output.coordinates,
+        settings=SETTINGS_FILE
+    output:
+        f"{ROOT}/ensemble/cluster.done.json"
+    shell:
+        "python scripts/amber_workflow.py cluster --config {input.settings:q} --root {ROOT:q}"
+
+rule amber_export:
+    input:
+        clustered=rules.amber_cluster.output,
+        settings=SETTINGS_FILE, screen=SETTINGS["screen_config"],
+        receptor=SCREEN["receptor_pdb"]
+    output:
+        f"{ROOT}/ensemble/manifest.json"
+    shell:
+        "python scripts/amber_workflow.py export --config {input.settings:q} --root {ROOT:q}"
+
+# Reviewed complexes are a separate explicit target, not an automatic all-hit MD run.
+rule amber_prepare_complex:
+    input:
+        receptor=lambda wc: COMPLEXES[wc.compound]["receptor_pdb"],
+        ligand=lambda wc: COMPLEXES[wc.compound]["ligand_sdf"],
+        settings=SETTINGS_FILE,
+        manifest=lambda wc: SETTINGS["complexes_csv"]
+    output:
+        top=f"{ROOT}/complexes/{{compound}}/system/system.prmtop",
+        coordinates=f"{ROOT}/complexes/{{compound}}/system/system.inpcrd",
+        provenance=f"{ROOT}/complexes/{{compound}}/system/provenance.json",
+        complex_top=f"{ROOT}/complexes/{{compound}}/system/complex.prmtop",
+        receptor_top=f"{ROOT}/complexes/{{compound}}/system/receptor.prmtop",
+        ligand_top=f"{ROOT}/complexes/{{compound}}/system/ligand.prmtop"
+    shell:
+        "python scripts/amber_workflow.py complex --config {input.settings:q} --root {ROOT:q} --compound {wildcards.compound:q}"
+
+rule amber_complex_minimize:
+    input:
+        top=rules.amber_prepare_complex.output.top,
+        coordinates=rules.amber_prepare_complex.output.coordinates,
+        settings=SETTINGS_FILE
+    output:
+        restart=f"{ROOT}/complexes/{{compound}}/rep{{replicate}}/min.rst7",
+        done=f"{ROOT}/complexes/{{compound}}/rep{{replicate}}/min.done.json"
+    resources:
+        gpu=GPU
+    shell:
+        "python scripts/amber_workflow.py md --config {input.settings:q} --root {ROOT:q} --stage min --replicate {wildcards.replicate} --compound {wildcards.compound:q}"
+
+rule amber_complex_dynamics:
+    input:
+        previous=lambda wc: f"{ROOT}/complexes/{wc.compound}/rep{wc.replicate}/{STAGES[wc.stage]}.rst7",
+        previous_done=lambda wc: f"{ROOT}/complexes/{wc.compound}/rep{wc.replicate}/{STAGES[wc.stage]}.done.json",
+        top=rules.amber_prepare_complex.output.top,
+        coordinates=rules.amber_prepare_complex.output.coordinates,
+        settings=SETTINGS_FILE
+    output:
+        restart=f"{ROOT}/complexes/{{compound}}/rep{{replicate}}/{{stage}}.rst7",
+        trajectory=f"{ROOT}/complexes/{{compound}}/rep{{replicate}}/{{stage}}.nc",
+        done=f"{ROOT}/complexes/{{compound}}/rep{{replicate}}/{{stage}}.done.json"
+    wildcard_constraints:
+        stage="heat|equilibrate|production"
+    resources:
+        gpu=GPU
+    shell:
+        "python scripts/amber_workflow.py md --config {input.settings:q} --root {ROOT:q} --stage {wildcards.stage} --replicate {wildcards.replicate} --compound {wildcards.compound:q}"
+
+rule amber_mmgbsa:
+    input:
+        trajectories=lambda wc: expand(f"{ROOT}/complexes/{wc.compound}/rep{{replicate}}/production.nc", replicate=REPLICATES),
+        done=lambda wc: expand(f"{ROOT}/complexes/{wc.compound}/rep{{replicate}}/production.done.json", replicate=REPLICATES),
+        top=rules.amber_prepare_complex.output.top,
+        complex_top=rules.amber_prepare_complex.output.complex_top,
+        receptor_top=rules.amber_prepare_complex.output.receptor_top,
+        ligand_top=rules.amber_prepare_complex.output.ligand_top,
+        settings=SETTINGS_FILE
+    output:
+        f"{ROOT}/complexes/{{compound}}/mmgbsa.json"
+    shell:
+        "python scripts/amber_workflow.py mmgbsa --config {input.settings:q} --root {ROOT:q} --compound {wildcards.compound:q}"
+
+rule rescore:
+    input:
+        expand(f"{ROOT}/complexes/{{compound}}/mmgbsa.json", compound=list(COMPLEXES))
+    output:
+        f"{ROOT}/mmgbsa_summary.csv"
+    run:
+        import csv, json
+        if not COMPLEXES:
+            raise ValueError("Configure complexes_csv with reviewed pose-specific inputs before requesting rescore")
+        records = [json.loads(Path(p).read_text()) for p in input]
+        records.sort(key=lambda record: record["mean_kcal_mol"])
+        with open(output[0], "w", newline="") as fh:
+            writer = csv.DictWriter(fh, fieldnames=["id", "mean_kcal_mol", "between_replicate_sd_kcal_mol", "entropy_included"])
+            writer.writeheader()
+            for record in records:
+                writer.writerow({key: record[key] for key in writer.fieldnames})

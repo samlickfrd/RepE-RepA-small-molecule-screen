@@ -1,0 +1,27 @@
+{
+  "protein": "pSC101 RepA (Rep101)",
+  "reference_plasmid": "pBbS8k-RFP",
+  "addgene_plasmid_id": 35276,
+  "addgene_sequence_id": 42943,
+  "source_genbank": "data/addgene-plasmid-35276-sequence-42943.gbk",
+  "source_sha256": "2aca4675d015f36d9f455c87b8a7691ba01fdf5ad9c50271037de8c9b2149eed",
+  "sequence_page": "https://www.addgene.org/35276/sequences/",
+  "study_doi": "10.1038/s41598-018-20016-w",
+  "cds_location_genbank": "complement(2601..3551)",
+  "translation_table": 11,
+  "protein_length_aa": 316,
+  "protein_sequence_sha256": "0699a4c4601b253d897c936dc11b8eae5ea1356b61be1c5af5a1f994b295a15c",
+  "matches_GenBank_translation": true,
+  "study_residue_identity_checks": {
+    "43": "R",
+    "46": "R",
+    "78": "M",
+    "83": "E",
+    "93": "E",
+    "99": "N",
+    "102": "K",
+    "115": "E"
+  },
+  "lab_construct_identity_verified": false,
+  "structure_available_in_this_update": false
+}

@@ -1,0 +1,383 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Mon Oct  5 13:41:51 2026
+
+@author: sam
+"""
+configfile: "config.yaml"
+
+import csv
+import math
+import shutil
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(workflow.basedir) / "scripts"))
+from screen_config import resolve_screen, load_compounds_csv
+from screen_resources import memory_mb
+from aggregate_results import aggregate
+from screen_cascade import select_vina_fraction, docking_summary
+
+SCREEN = resolve_screen(config)
+ACTIVE_PROTEIN = SCREEN["protein_name"]
+ACTIVE_POCKET = SCREEN["pocket_name"]
+POCKET = SCREEN["pocket"]
+RECEPTOR_PDB = SCREEN["receptor_pdb"]
+PROTEIN_SEQUENCE = SCREEN["sequence"]
+RESULTS_DIR = SCREEN["results_dir"]
+CASCADE = config.get("docking_cascade", {}).get("enabled", False)
+if not isinstance(CASCADE, bool):
+    raise ValueError("docking_cascade.enabled must be true or false")
+if CASCADE:
+    fraction = float(config.get("docking_cascade", {}).get("top_percent", 10))
+    if not math.isfinite(fraction) or not 0 < fraction <= 100:
+        raise ValueError("GNINA percentage must be greater than zero and at most 100")
+STOP_AFTER = config.get("stop_after", "boltz")
+if STOP_AFTER not in ("gnina", "boltz"):
+    raise ValueError("stop_after must be gnina or boltz")
+if STOP_AFTER == "gnina" and config.get("amber_rescore", {}).get("enabled", False):
+    raise ValueError("Docking-only runs cannot enable AMBER rescoring")
+AMBER_RESCORE = config.get("amber_rescore", {}).get("enabled", False)
+if not isinstance(AMBER_RESCORE, bool):
+    raise ValueError("amber_rescore.enabled must be true or false")
+PRESELECTED_BOLTZ = config.get("boltz", {}).get("preselected_hits_csv")
+BOLTZ_SAMPLES = config.get("boltz", {}).get("diffusion_samples", 1)
+if isinstance(BOLTZ_SAMPLES, bool) or not isinstance(BOLTZ_SAMPLES, int) or BOLTZ_SAMPLES < 1:
+    raise ValueError("boltz.diffusion_samples must be a positive integer")
+BOLTZ_ROOT = f"{RESULTS_DIR}/amber_rescore/boltz" if AMBER_RESCORE else f"{RESULTS_DIR}/boltz"
+BOLTZ_INPUT_CSV = f"{RESULTS_DIR}/amber_rescore/boltz_input_hits.csv" if AMBER_RESCORE else f"{RESULTS_DIR}/boltz_input_hits.csv"
+BOLTZ_FINAL_CSV = f"{RESULTS_DIR}/amber_rescore/boltz_final_results.csv" if AMBER_RESCORE else f"{RESULTS_DIR}/boltz_final_results.csv"
+
+if PRESELECTED_BOLTZ:
+    # Ensemble-wide selection runs Boltz once per unique molecule, in isolation
+    # from any previous per-conformer or single-receptor Boltz outputs.
+    BOLTZ_ROOT = f"{RESULTS_DIR}/amber_ensemble/boltz"
+    BOLTZ_INPUT_CSV = f"{RESULTS_DIR}/amber_ensemble/boltz_input_hits.csv"
+    BOLTZ_FINAL_CSV = f"{RESULTS_DIR}/amber_ensemble/boltz_final_results.csv"
+
+SMILES_DICT = load_compounds_csv(config["compounds_csv"])
+COMPOUND_IDS = list(SMILES_DICT)
+LIGAND_ROOT = config.get("ligand_cache_dir", f"{RESULTS_DIR}/ligands")
+GNINA_LIGAND_ROOT = config.get("gnina_ligand_cache_dir", f"{RESULTS_DIR}/gnina_ligands")
+def requested_memory(stage, count=1):
+    return memory_mb(count, stage, config)
+
+def gnina_selection(wildcards):
+    if not CASCADE:
+        return []
+    selected = checkpoints.select_vina_for_gnina.get().output[0]
+    if wildcards.compound_id not in load_compounds_csv(selected):
+        raise ValueError(f"{wildcards.compound_id} was not selected for GNINA")
+    return selected
+
+def gnina_result_inputs(wildcards):
+    if CASCADE:
+        selected = checkpoints.select_vina_for_gnina.get().output[0]
+        ids = list(load_compounds_csv(selected))
+    else:
+        ids = COMPOUND_IDS
+    return expand(f"{RESULTS_DIR}/gnina/{{compound_id}}_result.json", compound_id=ids)
+
+DOCKING_CPU = config.get("docking_cpu", 4)
+if isinstance(DOCKING_CPU, bool) or not isinstance(DOCKING_CPU, int) or DOCKING_CPU < 1:
+    raise ValueError("docking_cpu must be a positive integer")
+VINA_PATH = shutil.which("vina")
+GNINA_PATH = shutil.which("gnina") or str(Path.home() / "gnina")
+BOLTZ_PATH = shutil.which("boltz")
+
+# Target
+rule all:
+    input:
+        f"{RESULTS_DIR}/vina_histogram.png",
+        f"{RESULTS_DIR}/gnina_histogram.png",
+        ([f"{RESULTS_DIR}/docking_summary.json"] if STOP_AFTER == "gnina" else [BOLTZ_FINAL_CSV])
+
+checkpoint select_vina_for_gnina:
+    input:
+        vina=f"{RESULTS_DIR}/vina_final_results.csv",
+        compounds=config["compounds_csv"]
+    output:
+        f"{RESULTS_DIR}/gnina_input_hits.csv"
+    resources:
+        mem_mb=requested_memory("aggregate", len(COMPOUND_IDS))
+    run:
+        select_vina_fraction(input.vina, input.compounds, output[0],
+                             config.get("docking_cascade", {}).get("top_percent", 10))
+
+rule docking_summary:
+    input:
+        vina=f"{RESULTS_DIR}/vina_final_results.csv",
+        gnina=f"{RESULTS_DIR}/gnina_final_results.csv"
+    output:
+        f"{RESULTS_DIR}/docking_summary.json"
+    resources:
+        mem_mb=requested_memory("aggregate", len(COMPOUND_IDS))
+    run:
+        docking_summary(input.vina, input.gnina, output[0], f"{ACTIVE_PROTEIN}/{ACTIVE_POCKET}")
+
+# Receptor prep (runs once)
+rule prepare_receptor:
+    resources:
+        mem_mb=requested_memory("receptor")
+    input:
+        RECEPTOR_PDB
+    output:
+        f"{RESULTS_DIR}/receptor.pdbqt"
+    shell:
+        "python scripts/prepare_receptor.py {input:q} {RESULTS_DIR}/receptor"
+
+# Ligand prep (runs once per compound)
+rule prepare_ligand:
+    resources:
+        mem_mb=requested_memory("prepare")
+    output:
+        mol=f"{LIGAND_ROOT}/{{compound_id}}.mol",
+        pdbqt=f"{LIGAND_ROOT}/{{compound_id}}.pdbqt",
+        status=f"{LIGAND_ROOT}/{{compound_id}}_status.json"
+    params:
+        smiles=lambda wc: SMILES_DICT[wc.compound_id],
+        filters_enabled=config["filters"]["enabled"],
+        max_mw=config["filters"]["max_mw"],
+        max_logp=config["filters"]["max_logp"],
+        max_hbd=config["filters"]["max_hbd"],
+        max_hba=config["filters"]["max_hba"]
+    shell:
+        """
+        python scripts/prepare_ligand.py "{params.smiles}" {wildcards.compound_id} \
+            {output.mol} {output.pdbqt} {output.status} \
+            {params.filters_enabled} \
+            {params.max_mw} {params.max_logp} {params.max_hbd} {params.max_hba}
+        """
+
+# GNINA 1.1 cannot parse Meeko's flexible ring-closure pseudo-atom types.
+rule prepare_gnina_ligand:
+    resources:
+        mem_mb=requested_memory("prepare")
+    input:
+        mol=f"{LIGAND_ROOT}/{{compound_id}}.mol",
+        vina=f"{LIGAND_ROOT}/{{compound_id}}.pdbqt",
+        status=f"{LIGAND_ROOT}/{{compound_id}}_status.json"
+    output:
+        pdbqt=f"{GNINA_LIGAND_ROOT}/{{compound_id}}.pdbqt",
+        status=f"{GNINA_LIGAND_ROOT}/{{compound_id}}_status.json"
+    shell:
+        "python scripts/prepare_gnina_ligand.py {input.mol:q} {input.vina:q} {output.pdbqt:q} {output.status:q}"
+
+# Docking (runs once per compound)
+rule dock_vina:
+    resources:
+        mem_mb=requested_memory("vina")
+    threads: DOCKING_CPU
+    input:
+        receptor=f"{RESULTS_DIR}/receptor.pdbqt",
+        ligand=f"{LIGAND_ROOT}/{{compound_id}}.pdbqt"
+    output:
+        docked=f"{RESULTS_DIR}/vina/{{compound_id}}_docked.pdbqt",
+        log=f"{RESULTS_DIR}/vina/{{compound_id}}_log.txt",
+        result=f"{RESULTS_DIR}/vina/{{compound_id}}_result.json"
+    params:
+        cx=POCKET["center"]["x"], cy=POCKET["center"]["y"], cz=POCKET["center"]["z"],
+        sx=POCKET["box_size"]["x"], sy=POCKET["box_size"]["y"], sz=POCKET["box_size"]["z"],
+        exh=config["vina_exhaustiveness"],
+        modes=config["vina_num_modes"]
+    shell:
+        """
+        python scripts/dock.py {VINA_PATH} {input.receptor} {input.ligand} \
+            {params.cx} {params.cy} {params.cz} \
+            {params.sx} {params.sy} {params.sz} \
+            {params.exh} {params.modes} \
+            {output.docked} {output.log} {output.result} {wildcards.compound_id} --cpu {threads}
+        """
+
+rule dock_gnina:
+    threads: DOCKING_CPU
+    resources:
+        gpu=1,
+        mem_mb=requested_memory("gnina")
+    input:
+        receptor=f"{RESULTS_DIR}/receptor.pdbqt",
+        ligand=f"{GNINA_LIGAND_ROOT}/{{compound_id}}.pdbqt",
+        ligand_status=f"{GNINA_LIGAND_ROOT}/{{compound_id}}_status.json",
+        selection=gnina_selection
+    output:
+        docked=f"{RESULTS_DIR}/gnina/{{compound_id}}_docked.pdbqt",
+        log=f"{RESULTS_DIR}/gnina/{{compound_id}}_log.txt",
+        result=f"{RESULTS_DIR}/gnina/{{compound_id}}_result.json"
+    params:
+        cx=POCKET["center"]["x"], cy=POCKET["center"]["y"], cz=POCKET["center"]["z"],
+        sx=POCKET["box_size"]["x"], sy=POCKET["box_size"]["y"], sz=POCKET["box_size"]["z"]
+    shell:
+        """
+        python scripts/dock_gnina.py {GNINA_PATH} {input.receptor} {input.ligand} \
+            {params.cx} {params.cy} {params.cz} \
+            {params.sx} {params.sy} {params.sz} \
+            {output.docked} {output.log} {output.result} {wildcards.compound_id} --cpu {threads}
+        """
+
+# Combine everything into one CSV
+rule aggregate_vina_results:
+    input:
+        expand(f"{RESULTS_DIR}/vina/{{compound_id}}_result.json", compound_id=COMPOUND_IDS)
+    output:
+        f"{RESULTS_DIR}/vina_final_results.csv"
+    resources:
+        mem_mb=requested_memory("aggregate", len(COMPOUND_IDS))
+    run:
+        aggregate(list(input), output[0])
+
+rule aggregate_gnina_results:
+    input:
+        gnina_result_inputs
+    output:
+        f"{RESULTS_DIR}/gnina_final_results.csv"
+    resources:
+        mem_mb=requested_memory("aggregate", len(COMPOUND_IDS))
+    run:
+        aggregate(list(input), output[0])
+
+rule histogram_vina:
+    input:
+        f"{RESULTS_DIR}/vina_final_results.csv"
+    output:
+        f"{RESULTS_DIR}/vina_histogram.png"
+    shell:
+        "python scripts/make_histogram.py {input} {output}"
+
+rule histogram_gnina:
+    input:
+        f"{RESULTS_DIR}/gnina_final_results.csv"
+    output:
+        f"{RESULTS_DIR}/gnina_histogram.png"
+    shell:
+        "python scripts/make_histogram.py {input} {output}"
+
+rule select_vina_hits:
+    input:
+        f"{RESULTS_DIR}/vina_final_results.csv"
+    output:
+        f"{RESULTS_DIR}/vina_top_hits.csv"
+    params:
+        n_sd=config["hit_calling"]["n_sd"]
+    shell:
+        "python scripts/call_hits.py {input} {output} {params.n_sd}"
+
+rule select_gnina_hits:
+    input:
+        f"{RESULTS_DIR}/gnina_final_results.csv"
+    output:
+        f"{RESULTS_DIR}/gnina_top_hits.csv"
+    params:
+        n_sd=config["hit_calling"]["n_sd"]
+    shell:
+        "python scripts/call_hits.py {input} {output} {params.n_sd}"
+
+checkpoint consensus_hits:
+    input:
+        vina=f"{RESULTS_DIR}/vina_top_hits.csv",
+        gnina=f"{RESULTS_DIR}/gnina_top_hits.csv",
+        compounds=config["compounds_csv"]
+    output:
+        f"{RESULTS_DIR}/top_hits.csv"
+    shell:
+        "python scripts/consensus_hits.py {input.vina} {input.gnina} {input.compounds} {output}"
+def boltz_candidate_table(wildcards):
+    if PRESELECTED_BOLTZ:
+        return PRESELECTED_BOLTZ
+    if AMBER_RESCORE:
+        return checkpoints.inline_amber_shortlist.get().output[0]
+    return checkpoints.consensus_hits.get().output[0]
+
+def boltz_candidate_scores(wildcards):
+    if PRESELECTED_BOLTZ or not AMBER_RESCORE:
+        return []
+    return expand(f"{RESULTS_DIR}/amber_rescore/complexes/{{compound}}/mmgbsa.json",
+                  compound=inline_candidate_ids(wildcards))
+
+checkpoint limit_boltz_input:
+    input:
+        hits=boltz_candidate_table,
+        scores=boltz_candidate_scores
+    output:
+        BOLTZ_INPUT_CSV
+    params:
+        maximum=config["boltz"]["max_compounds"],
+        preselected=bool(PRESELECTED_BOLTZ)
+    run:
+        from amber_inline import select_for_boltz, copy_preselected_hits
+        if params.preselected:
+            copy_preselected_hits(input.hits, output[0], params.maximum)
+        else:
+            select_for_boltz(input.hits, output[0], params.maximum,
+                             list(input.scores) if AMBER_RESCORE else None)
+
+def boltz_selection_table(wildcards):
+    return checkpoints.limit_boltz_input.get().output[0]
+
+def get_boltz_compound_ids(wildcards):
+    with open(boltz_selection_table(wildcards)) as f:
+        return [row["id"] for row in csv.DictReader(f)]
+
+def get_boltz_smiles_dict():
+    with open(BOLTZ_INPUT_CSV) as f:
+        return {row["id"]: row["smiles"] for row in csv.DictReader(f)}
+
+rule prepare_boltz_input:
+    input:
+        selected_hits=boltz_selection_table
+    output:
+        yaml=f"{BOLTZ_ROOT}/{{compound_id}}/{{compound_id}}.yaml",
+        status=f"{BOLTZ_ROOT}/{{compound_id}}/prep_status.txt"
+    params:
+        smiles=lambda wc: get_boltz_smiles_dict()[wc.compound_id],
+        seq=PROTEIN_SEQUENCE,
+        protein_copies=SCREEN["protein_copies"]
+    shell:
+        """
+        python scripts/prepare_boltz_input.py {wildcards.compound_id} "{params.smiles}" "{params.seq}" \
+            {output.yaml} {output.status} --protein-copies {params.protein_copies}
+        """
+
+rule run_boltz:
+    input:
+        yaml=f"{BOLTZ_ROOT}/{{compound_id}}/{{compound_id}}.yaml",
+        status=f"{BOLTZ_ROOT}/{{compound_id}}/prep_status.txt"
+    output:
+        done=f"{BOLTZ_ROOT}/{{compound_id}}/done.txt"
+    params:
+        out_dir=f"{BOLTZ_ROOT}/{{compound_id}}/output",
+        diffusion_samples=BOLTZ_SAMPLES
+    resources:
+        boltz_slots=1
+    shell:
+        """
+        python scripts/run_boltz.py {BOLTZ_PATH} {input.yaml} {params.out_dir} \
+            {wildcards.compound_id} {input.status} {output.done} --diffusion-samples {params.diffusion_samples}
+        """
+
+rule parse_boltz_result:
+    input:
+        done=f"{BOLTZ_ROOT}/{{compound_id}}/done.txt"
+    output:
+        result=f"{BOLTZ_ROOT}/{{compound_id}}/result.json"
+    params:
+        out_dir=f"{BOLTZ_ROOT}/{{compound_id}}/output",
+        diffusion_samples=BOLTZ_SAMPLES
+    shell:
+        "python scripts/parse_boltz_results.py {params.out_dir} {wildcards.compound_id} {input.done} {output.result}"
+
+def aggregate_boltz_input(wildcards):
+    ids = get_boltz_compound_ids(wildcards)
+    return expand(f"{BOLTZ_ROOT}/{{compound_id}}/result.json", compound_id=ids)
+
+rule aggregate_boltz_results:
+    input:
+        aggregate_boltz_input
+    output:
+        BOLTZ_FINAL_CSV
+    shell:
+        "python scripts/aggregate_boltz_results.py {input} {output}"
+
+# AMBER rescoring becomes a required dependency of Boltz only when enabled.
+if AMBER_RESCORE:
+    include: "amber/inline_rescore.smk"

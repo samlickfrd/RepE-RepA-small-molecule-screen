@@ -1,0 +1,6 @@
+{
+  "NTD_CA_fit_B_to_A_RMSD_A": 2.25,
+  "n_pairs": 102,
+  "B6_sphere_fraction_within_2A_of_A_protein_after_NTD_fit": 0.74,
+  "interpretation": "The B-site cavity is not simply duplicated in chain A. Domain-relative geometry and side-chain differences may contribute; ligand action is untested."
+}

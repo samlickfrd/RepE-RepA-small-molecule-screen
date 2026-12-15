@@ -1,0 +1,25 @@
+# Separate pilot workflow: snakemake -s amber/Snakefile -n --cores 1
+screen_config: config.yaml
+# Must be changed after reviewing protonation, termini, missing residues,
+# structural waters/cofactors and the intended receptor sequence.
+preparation_reviewed: false
+sequence_policy: preserve_input
+md_engine: pmemd.cuda
+seed: 20261019
+replicates: 3
+conformers_per_pocket: 3
+# Exploration settings, not evidence of convergence or switching.
+heat_ps: 100
+equilibrate_ps: 1000
+production_ns: 5
+timestep_ps: 0.002
+save_interval_ps: 10
+cluster_discard_fraction: 0.2
+pocket_margin_angstrom: 5
+water_buffer_angstrom: 12
+# Neutralizing counterions only; MM/GBSA salt below does not add MD salt.
+mmgbsa_salt_molar: 0.15
+mmgbsa_interval: 1
+# Optional reviewed, pose-specific complex inputs. Never reconstruct bonds from PDBQT.
+# id,receptor_pdb,ligand_sdf,net_charge
+complexes_csv: null

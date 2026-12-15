@@ -1,0 +1,5 @@
+{
+  "source_tool_manifest_sha256": "4e0eb0edb1c45d34dc348e6ece4f07c457ebebced1a676dcb398961bfe302e98",
+  "original_report_job": "62667568",
+  "scope": "Missing-only Boltz affinity tail; no source plan, molecule selection or existing successful prediction changes"
+}

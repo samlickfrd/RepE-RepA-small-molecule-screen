@@ -1,0 +1,99 @@
+{
+  "task_id": "monomer",
+  "identity_sha256": "fixture-monomer",
+  "protein": "RepA",
+  "copies": 1,
+  "sequence": "MSELVVFKANELAISRYDLTEHETKLILCCVALLNPTIENPTRKERTVSFTYNQYAQMMNISRENAYGVLAKATRELMTRTVEIRNPLVKGFEIFQWTNYAKFSSEKLELVFSEEILPYLFQLKKFIKYNLEHVKSFENKYSMRIYEWLLKELTQKKTHKANIEISLDEFKFMLMLENNYHEFKRLNQWVLKPISKDLNTYSNMKLVVDKRGRPTDTLIFQVELDRQMDLVTELENNQIKMNGDKIPTTITSDSYLHNGLRKTLHDALTAKIQLTSFEAKFLSDMQSKYDLNGSFSWLTQKQRTTLENILAKYGRI",
+  "smiles": "O=C(Nc1ccccc1)Nc1cccc(-c2noc(-c3ccc4c(c3)OCO4)n2)c1",
+  "pocket_molecule_links": [
+    {
+      "parent": "RepA_e83_single",
+      "id": "iccb_0136165"
+    }
+  ],
+  "affinity": {
+    "affinity_pred_value": 0.938889741897583,
+    "affinity_probability_binary": 0.38952887058258057,
+    "affinity_pred_value1": 0.8903321027755737,
+    "affinity_probability_binary1": 0.40264320373535156,
+    "affinity_pred_value2": 0.9874474406242371,
+    "affinity_probability_binary2": 0.37641456723213196
+  },
+  "confidences": [
+    {
+      "confidence_score": 0.8293021321296692,
+      "ptm": 0.8783583641052246,
+      "iptm": 0.8734659552574158,
+      "ligand_iptm": 0.8734659552574158,
+      "protein_iptm": 0.0,
+      "complex_plddt": 0.8182612061500549,
+      "complex_iplddt": 0.6630479097366333,
+      "complex_pde": 0.641187846660614,
+      "complex_ipde": 1.7279207706451416,
+      "chains_ptm": {
+        "0": 0.8788228034973145,
+        "1": 0.824272632598877
+      },
+      "pair_chains_iptm": {
+        "0": {
+          "0": 0.8788228034973145,
+          "1": 0.4816644489765167
+        },
+        "1": {
+          "0": 0.8734659552574158,
+          "1": 0.824272632598877
+        }
+      }
+    },
+    {
+      "confidence_score": 0.820824146270752,
+      "ptm": 0.7635952234268188,
+      "iptm": 0.8673256635665894,
+      "ligand_iptm": 0.8673256635665894,
+      "protein_iptm": 0.0,
+      "complex_plddt": 0.809198796749115,
+      "complex_iplddt": 0.679419994354248,
+      "complex_pde": 0.9161815643310547,
+      "complex_ipde": 2.146085262298584,
+      "chains_ptm": {
+        "0": 0.7542507648468018,
+        "1": 0.8083788156509399
+      },
+      "pair_chains_iptm": {
+        "0": {
+          "0": 0.7542507648468018,
+          "1": 0.3925279676914215
+        },
+        "1": {
+          "0": 0.8673256635665894,
+          "1": 0.8083788156509399
+        }
+      }
+    },
+    {
+      "confidence_score": 0.8207875490188599,
+      "ptm": 0.8379479646682739,
+      "iptm": 0.863583505153656,
+      "ligand_iptm": 0.863583505153656,
+      "protein_iptm": 0.0,
+      "complex_plddt": 0.8100885152816772,
+      "complex_iplddt": 0.6969766616821289,
+      "complex_pde": 0.7528381943702698,
+      "complex_ipde": 1.912050724029541,
+      "chains_ptm": {
+        "0": 0.8357481956481934,
+        "1": 0.8237312436103821
+      },
+      "pair_chains_iptm": {
+        "0": {
+          "0": 0.8357481956481934,
+          "1": 0.47347837686538696
+        },
+        "1": {
+          "0": 0.863583505153656,
+          "1": 0.8237312436103821
+        }
+      }
+    }
+  ]
+}

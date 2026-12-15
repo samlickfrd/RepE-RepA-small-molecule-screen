@@ -1,0 +1,152 @@
+[
+  {
+    "name": "interface118_shifted",
+    "receptor": "1REP_monomer",
+    "pocket": 1,
+    "center": [
+      8.76,
+      44.27,
+      60.33
+    ],
+    "box_size": [
+      20,
+      20,
+      20
+    ],
+    "priority": "retain as primary interface site",
+    "interpretation": "Existing interface region with a geometric box adjustment. Mutant crystal coordinates remain the starting receptor.",
+    "fpocket": {
+      "receptor": "1REP_monomer",
+      "pocket": 1,
+      "score": 0.283,
+      "druggability_score": 0.74,
+      "volume_A3": 866.232,
+      "n_spheres": 90,
+      "center_x": 5.367,
+      "center_y": 44.002,
+      "center_z": 59.815,
+      "min_sphere_to_res118_A": 3.553,
+      "min_sphere_to_linker_A": 8.657,
+      "min_sphere_to_DNA_A": 3.798,
+      "fraction_spheres_within_3A_DNA": 0.0,
+      "min_sphere_to_removed_partner_A": null,
+      "fraction_spheres_within_2A_removed_partner": null,
+      "linker_residues": "",
+      "interface_residues": "",
+      "DNA_contact_residues": "C:ARG83;C:SER121;C:TYR127",
+      "lining_residues_5A": "C:ALA119;C:ALA90;C:ARG83;C:GLN84;C:GLU93;C:GLY91;C:HIS120;C:ILE116;C:ILE82;C:LEU86;C:LYS117;C:LYS87;C:LYS92;C:PHE115;C:PHE89;C:PRO113;C:PRO118;C:SER121;C:TRP114;C:TYR127",
+      "sphere_span_A": [
+        19.432,
+        8.204,
+        8.237
+      ],
+      "sphere_file": "inputs/1REP_monomer_out/pockets/pocket1_vert.pqr"
+    },
+    "box_metrics": {
+      "dna_atoms_inside_box": 0,
+      "min_dna_atom_to_box_A": 3.498,
+      "fraction_pocket_sphere_centers_in_box": 0.944
+    },
+    "unresolved_sidechain_residues_in_5A_lining": []
+  },
+  {
+    "name": "linker_dimer_B",
+    "receptor": "2Z9O_dimer",
+    "pocket": 6,
+    "box_size": [
+      20,
+      18,
+      16
+    ],
+    "priority": "additional candidate for a limited pilot",
+    "interpretation": "Near B152-B156; detected with both protomers present. Strong fpocket druggability, but conformational and chain asymmetry require checking. Binding could stabilize the dimer.",
+    "center": [
+      49.602,
+      -21.753,
+      64.06
+    ],
+    "fpocket": {
+      "receptor": "2Z9O_dimer",
+      "pocket": 6,
+      "score": 0.084,
+      "druggability_score": 0.886,
+      "volume_A3": 574.339,
+      "n_spheres": 50,
+      "center_x": 49.602,
+      "center_y": -21.753,
+      "center_z": 64.06,
+      "min_sphere_to_res118_A": 18.106,
+      "min_sphere_to_linker_A": 3.41,
+      "min_sphere_to_DNA_A": 10.838,
+      "fraction_spheres_within_3A_DNA": 0.0,
+      "min_sphere_to_removed_partner_A": null,
+      "fraction_spheres_within_2A_removed_partner": null,
+      "linker_residues": "B:GLU153;B:GLU156;B:LYS155;B:SER152;B:THR154",
+      "interface_residues": "",
+      "DNA_contact_residues": "",
+      "lining_residues_5A": "B:ARG33;B:ARG37;B:GLU153;B:GLU156;B:ILE70;B:LEU31;B:LEU41;B:LYS155;B:LYS36;B:PHE71;B:SER152;B:SER32;B:THR154;B:TYR40",
+      "sphere_span_A": [
+        12.2,
+        8.902,
+        6.659
+      ],
+      "sphere_file": "inputs/2Z9O_dimer_out/pockets/pocket6_vert.pqr"
+    },
+    "box_metrics": {
+      "dna_atoms_inside_box": 0,
+      "min_dna_atom_to_box_A": 3.667,
+      "fraction_pocket_sphere_centers_in_box": 1.0
+    },
+    "unresolved_sidechain_residues_in_5A_lining": []
+  },
+  {
+    "name": "linker_monomer",
+    "receptor": "1REP_monomer",
+    "pocket": 7,
+    "box_size": [
+      20,
+      18,
+      20
+    ],
+    "priority": "exploratory comparison; low confidence",
+    "interpretation": "Near C146-C153 at an interdomain cleft. Clear of the original DNA, but poor fpocket score/druggability. This is not established to be the same pocket as linker_dimer_B.",
+    "center": [
+      21.958,
+      48.991,
+      30.443
+    ],
+    "fpocket": {
+      "receptor": "1REP_monomer",
+      "pocket": 7,
+      "score": -0.07,
+      "druggability_score": 0.0,
+      "volume_A3": 824.376,
+      "n_spheres": 64,
+      "center_x": 21.958,
+      "center_y": 48.991,
+      "center_z": 30.443,
+      "min_sphere_to_res118_A": 31.337,
+      "min_sphere_to_linker_A": 3.409,
+      "min_sphere_to_DNA_A": 21.667,
+      "fraction_spheres_within_3A_DNA": 0.0,
+      "min_sphere_to_removed_partner_A": null,
+      "fraction_spheres_within_2A_removed_partner": null,
+      "linker_residues": "C:ARG150;C:GLN148;C:GLU153;C:PHE146;C:PHE149;C:THR147",
+      "interface_residues": "",
+      "DNA_contact_residues": "",
+      "lining_residues_5A": "C:ARG150;C:ARG17;C:ARG173;C:ASP176;C:ASP244;C:CYS170;C:GLN148;C:GLN171;C:GLU153;C:GLY177;C:LYS174;C:PHE146;C:PHE149;C:PRO175;C:PRO221;C:THR147;C:THR246;C:TYR172",
+      "sphere_span_A": [
+        10.752,
+        7.914,
+        10.544
+      ],
+      "sphere_file": "inputs/1REP_monomer_out/pockets/pocket7_vert.pqr"
+    },
+    "box_metrics": {
+      "dna_atoms_inside_box": 0,
+      "min_dna_atom_to_box_A": 9.371,
+      "fraction_pocket_sphere_centers_in_box": 1.0
+    },
+    "unresolved_sidechain_residues_in_5A_lining": []
+  }
+]
